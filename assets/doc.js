@@ -23,6 +23,10 @@
       if (status) status.textContent = "";
       try {
         await navigator.clipboard.writeText(source.textContent);
+        // A prompt in a post was copied (not the server URL or code). Counted apart from app_store_click.
+        if (source.id && button.closest("article.prose .copy-block")?.querySelector(".prompt-bar")) {
+          try { window.posthog?.capture?.("prompt_copied", { prompt: source.id }); } catch (_) {}
+        }
         button.textContent = words.copied;
         button.classList.add("is-copied");
         if (status) status.textContent = words.copied;
