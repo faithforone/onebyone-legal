@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>Just one card: a 40-second game | one-by.one</title>
+    <meta name="description" content="Your to-do list grows every second. Can you finish more than it adds? A 40-second game about doing one thing at a time.">
+    <link rel="canonical" href="https://one-by.one/play/">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="one-by.one">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Just one card: a 40-second game | one-by.one">
+    <meta property="og:description" content="Your to-do list grows every second. Can you finish more than it adds?">
+    <meta property="og:url" content="https://one-by.one/play/">
+    <meta property="og:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="one-by.one: the card to do now, Build the deck, 25:00, with a Done button.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Just one card: a 40-second game | one-by.one">
+    <meta name="twitter:description" content="Your to-do list grows every second. Can you finish more than it adds?">
+    <meta name="twitter:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
+    <link rel="stylesheet" href="/assets/site.css?v=796e284f48">
+    <link rel="stylesheet" href="/assets/play.css?v=629bdaaad1">
+    <script src="/assets/play.js?v=6011aa0911" defer></script>
+    <script src="/assets/analytics.js?v=d63da2fd64" defer></script>
+  </head>
+  <body class="play-page">
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="wordmark" href="/" aria-label="one by one"><img src="/assets/icon.svg" width="28" height="28" alt="">one-by.one</a>
+        <nav class="topnav" aria-label="Main navigation">
+          <a class="toplink" href="/connect/">Connect</a>
+          <a class="toplink" href="/blog/">Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="game" id="game" data-phase="start">
+      <div class="game-box">
+        <p class="sr-only" id="live" aria-live="polite" role="status"></p>
+
+        <section class="screen screen-start" id="screen-start" aria-labelledby="play-title">
+          <p class="eyebrow">Just one card · 40 seconds</p>
+          <h1 id="play-title">Your to-do list grows every second. Can you finish more than it adds?</h1>
+          <p class="rules">Hold the big button to finish the card on top. Let go early and it starts over.<br>Notifications, the full list and “reorganizing” will all try to steal your 40 seconds.</p>
+          <button class="pbtn pbtn-main" id="start" type="button">Start</button>
+        </section>
+
+        <section class="screen screen-play" id="screen-play" aria-label="Game" hidden>
+          <div class="hud" aria-hidden="true">
+            <p class="hud-item"><span class="hud-label">Time</span><span class="hud-num" id="hud-time">40</span></p>
+            <p class="hud-item"><span class="hud-label">Done</span><span class="hud-num" id="hud-done">0</span></p>
+            <p class="hud-item"><span class="hud-label">On your list</span><span class="hud-num" id="hud-list">0</span></p>
+          </div>
+          <div class="stage" id="stage">
+            <div class="notifs" id="notifs"></div>
+            <div class="card" id="card">
+              <p class="card-label">Next up</p>
+              <p class="card-title" id="card-title"></p>
+            </div>
+            <button class="hold" id="hold" type="button" aria-describedby="hold-help"><span class="hold-fill" id="hold-fill"></span><span class="hold-text">Hold to do it</span></button>
+            <p class="sr-only" id="hold-help">Press and hold with a finger, the mouse, or the Space or Enter key until the bar is full.</p>
+            <div class="reorg" id="reorg" hidden>
+              <p>Reorganize the list?</p>
+              <button class="pbtn pbtn-small" id="reorg-yes" type="button">Yes</button>
+              <button class="pbtn pbtn-small pbtn-quiet" id="reorg-no" type="button">No</button>
+            </div>
+            <button class="seelist" id="seelist" type="button">See the whole list (<span id="seelist-n">0</span>)</button>
+            <div class="lock" id="lock" hidden>
+              <p class="lock-title" id="lock-title"></p>
+              <p class="lock-sub" id="lock-sub"></p>
+              <ul class="lock-list" id="lock-list" aria-hidden="true"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen screen-end" id="screen-end" aria-labelledby="end-title" hidden>
+          <p class="eyebrow">Time’s up</p>
+          <h2 id="end-title" tabindex="-1"></h2>
+          <ul class="counts">
+            <li><span id="c-notif"></span></li>
+            <li><span id="c-list"></span></li>
+            <li><span id="c-reorg"></span></li>
+          </ul>
+          <div class="type">
+            <p class="type-name" id="type-name"></p>
+            <p class="type-line" id="type-line"></p>
+          </div>
+          <div class="end-actions">
+            <button class="pbtn pbtn-main" id="again" type="button">Play again</button>
+            <button class="pbtn pbtn-quiet" id="share" type="button">Share</button>
+            <span class="copied" id="copied" role="status" aria-live="polite"></span>
+          </div>
+
+          <p class="app-line">one-by.one works like the middle of this game: your AI plans the day, your phone shows one card. <a href="https://apps.apple.com/app/id6766732077?pt=128870540&amp;ct=play-game">See it on the App Store</a></p>
+
+          <form class="signup" id="signup" novalidate>
+            <h3>One small thing, once a week</h3>
+            <p>One short email a week from the person who makes one-by.one: one thing to try and one prompt for your AI. Unsubscribe any time.</p>
+            <label class="field"><span class="sr-only">Email address</span>
+              <input type="email" name="email" id="su-email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+            </label>
+            <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" id="su-website" tabindex="-1" autocomplete="off"></label></div>
+            <label class="check"><input type="checkbox" id="su-consent" required><span>Send me these emails. I’ve read the <a href="/privacy/#email-list">privacy policy</a>.</span></label>
+            <button class="pbtn pbtn-main" type="submit" id="su-submit">Sign up</button>
+            <p class="su-msg" id="su-msg" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <a class="wordmark" href="/" aria-label="one by one"><img src="/assets/icon.svg" width="28" height="28" alt="">one-by.one</a>
+        <nav class="footer-nav" aria-label="Footer">
+          <div>
+            <h2>Product</h2>
+            <a href="/connect/">Connect</a>
+            <a href="/blog/">Blog</a>
+            <a href="/manifesto/">Why we make it</a>
+            <a href="/about/">About</a>
+          </div>
+          <div>
+            <h2>Support</h2>
+            <a href="/support/">Support</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+          </div>
+        </nav>
+        <div class="company">
+          <p><a href="mailto:privacy@one-by.one">privacy@one-by.one</a> · <a href="mailto:support@one-by.one">support@one-by.one</a> · © 2026 one-by.one</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
