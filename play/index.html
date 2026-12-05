@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light">
     <meta name="theme-color" content="#ffffff">
-    <title>Just one card: a 40-second game | one-by.one</title>
-    <meta name="description" content="Your to-do list grows every second. Can you finish more than it adds? A 40-second game about doing one thing at a time.">
+    <title>First, I'll just… — a game about getting started | one-by.one</title>
+    <meta name="description" content="A small email takes 4 minutes. How long will you take to start it? A game about all the things you do first.">
     <link rel="canonical" href="https://one-by.one/play/">
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="one-by.one">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Just one card: a 40-second game | one-by.one">
-    <meta property="og:description" content="Your to-do list grows every second. Can you finish more than it adds?">
+    <meta property="og:title" content="First, I'll just… — a game about getting started | one-by.one">
+    <meta property="og:description" content="A small email takes 4 minutes. How long will you take to start it?">
     <meta property="og:url" content="https://one-by.one/play/">
     <meta property="og:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
     <meta property="og:image:type" content="image/png">
@@ -22,12 +22,12 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="one-by.one: the card to do now, Build the deck, 25:00, with a Done button.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Just one card: a 40-second game | one-by.one">
-    <meta name="twitter:description" content="Your to-do list grows every second. Can you finish more than it adds?">
+    <meta name="twitter:title" content="First, I'll just… — a game about getting started | one-by.one">
+    <meta name="twitter:description" content="A small email takes 4 minutes. How long will you take to start it?">
     <meta name="twitter:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
     <link rel="stylesheet" href="/assets/site.css?v=796e284f48">
-    <link rel="stylesheet" href="/assets/play.css?v=629bdaaad1">
-    <script src="/assets/play.js?v=6011aa0911" defer></script>
+    <link rel="stylesheet" href="/assets/play.css?v=1eec65489e">
+    <script src="/assets/play.js?v=9c8ed84f05" defer></script>
     <script src="/assets/analytics.js?v=d63da2fd64" defer></script>
   </head>
   <body class="play-page">
@@ -41,66 +41,69 @@
       </div>
     </header>
 
-    <main class="game" id="game" data-phase="start">
+    <main class="game" id="game" data-phase="play" data-tier="1">
       <div class="game-box">
-        <p class="sr-only" id="live" aria-live="polite" role="status"></p>
+        <p class="sr-only" id="live" role="status" aria-live="polite"></p>
 
-        <section class="screen screen-start" id="screen-start" aria-labelledby="play-title">
-          <p class="eyebrow">Just one card · 40 seconds</p>
-          <h1 id="play-title">Your to-do list grows every second. Can you finish more than it adds?</h1>
-          <p class="rules">Hold the big button to finish the card on top. Let go early and it starts over.<br>Notifications, the full list and “reorganizing” will all try to steal your 40 seconds.</p>
-          <button class="pbtn pbtn-main" id="start" type="button">Start</button>
-        </section>
+        <div class="gtop">
+          <p class="eyebrow">A game about getting started</p>
+          <button class="mute" id="mute" type="button" aria-pressed="false" aria-label="Sound on"><span id="mute-ico" aria-hidden="true">🔊</span></button>
+        </div>
 
-        <section class="screen screen-play" id="screen-play" aria-label="Game" hidden>
-          <div class="hud" aria-hidden="true">
-            <p class="hud-item"><span class="hud-label">Time</span><span class="hud-num" id="hud-time">40</span></p>
-            <p class="hud-item"><span class="hud-label">Done</span><span class="hud-num" id="hud-done">0</span></p>
-            <p class="hud-item"><span class="hud-label">On your list</span><span class="hud-num" id="hud-list">0</span></p>
+        <div class="hud">
+          <div class="clock tod-am" id="clock-panel">
+            <p class="hud-label">Day <span id="day">1</span></p>
+            <p class="clock-time" id="clock" aria-hidden="true"></p>
+            <p class="sr-only" id="clock-sr" role="status" aria-live="polite"></p>
           </div>
-          <div class="stage" id="stage">
-            <div class="notifs" id="notifs"></div>
-            <div class="card" id="card">
-              <p class="card-label">Next up</p>
-              <p class="card-title" id="card-title"></p>
-            </div>
-            <button class="hold" id="hold" type="button" aria-describedby="hold-help"><span class="hold-fill" id="hold-fill"></span><span class="hold-text">Hold to do it</span></button>
-            <p class="sr-only" id="hold-help">Press and hold with a finger, the mouse, or the Space or Enter key until the bar is full.</p>
-            <div class="reorg" id="reorg" hidden>
-              <p>Reorganize the list?</p>
-              <button class="pbtn pbtn-small" id="reorg-yes" type="button">Yes</button>
-              <button class="pbtn pbtn-small pbtn-quiet" id="reorg-no" type="button">No</button>
-            </div>
-            <button class="seelist" id="seelist" type="button">See the whole list (<span id="seelist-n">0</span>)</button>
-            <div class="lock" id="lock" hidden>
-              <p class="lock-title" id="lock-title"></p>
-              <p class="lock-sub" id="lock-sub"></p>
-              <ul class="lock-list" id="lock-list" aria-hidden="true"></ul>
-            </div>
+          <div class="meter" id="meter-panel">
+            <p class="hud-label">Feeling productive</p>
+            <p class="meter-num"><span id="meter-emoji" aria-hidden="true">😐</span> <span id="meter">12</span>%</p>
           </div>
-        </section>
+        </div>
 
-        <section class="screen screen-end" id="screen-end" aria-labelledby="end-title" hidden>
-          <p class="eyebrow">Time’s up</p>
-          <h2 id="end-title" tabindex="-1"></h2>
-          <ul class="counts">
-            <li><span id="c-notif"></span></li>
-            <li><span id="c-list"></span></li>
-            <li><span id="c-reorg"></span></li>
-          </ul>
-          <div class="type">
-            <p class="type-name" id="type-name"></p>
-            <p class="type-line" id="type-line"></p>
+        <div class="board" id="board">
+          <div class="stickers" id="stickers" aria-hidden="true"></div>
+          <article class="task" id="task">
+            <p class="task-label">Today’s task</p>
+            <p class="task-title" id="task-title"></p>
+            <div class="task-foot">
+              <p class="task-meta"><span id="task-ico" aria-hidden="true">✉️</span> About <span id="task-min">4</span> min</p>
+              <button class="startbtn" id="startbtn" type="button">Start</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="after" id="after" role="status" aria-live="polite">Go on. Pick one.</p>
+
+        <div class="options" id="options-wrap">
+          <h1 class="first">First, I’ll just…</h1>
+          <div class="opts" id="opts"></div>
+        </div>
+
+        <section class="result" id="result" aria-label="Result" hidden>
+          <h2 class="res-head" id="res-head" tabindex="-1"></h2>
+          <p class="res-sub" id="res-sub"></p>
+          <div class="bubble" id="bubble"><span class="bubble-who" id="bubble-who"></span><span class="bubble-text" id="bubble-text"></span></div>
+
+          <div class="res-label rv" id="res-label">
+            <p class="res-label-kicker">You are</p>
+            <p class="res-label-name" id="label-name"></p>
+            <p class="res-label-line" id="label-line"></p>
           </div>
-          <div class="end-actions">
-            <button class="pbtn pbtn-main" id="again" type="button">Play again</button>
+          <p class="strip rv" id="strip"></p>
+          <p class="found rv" id="found"></p>
+
+          <div class="end-actions rv">
+            <button class="pbtn pbtn-main" id="again" type="button">One more</button>
             <button class="pbtn pbtn-quiet" id="share" type="button">Share</button>
             <span class="copied" id="copied" role="status" aria-live="polite"></span>
           </div>
+          <p class="mode rv" id="mode-wrap" hidden><button class="linkbtn" id="mode" type="button" aria-pressed="false">Random round: off</button></p>
 
-          <p class="app-line">one-by.one works like the middle of this game: your AI plans the day, your phone shows one card. <a href="https://apps.apple.com/app/id6766732077?pt=128870540&amp;ct=play-game">See it on the App Store</a></p>
+          <p class="app-line rv">one-by.one skips the ‘first, I’ll just’: your AI plans the day, your phone shows the one card to do now. <a href="https://apps.apple.com/app/id6766732077?pt=128870540&amp;ct=play-game">See it on the App Store</a></p>
 
-          <form class="signup" id="signup" novalidate>
+          <form class="signup rv" id="signup" novalidate>
             <h3>One small thing, once a week</h3>
             <p>One short email a week from the person who makes one-by.one: one thing to try and one prompt for your AI. Unsubscribe any time.</p>
             <label class="field"><span class="sr-only">Email address</span>
