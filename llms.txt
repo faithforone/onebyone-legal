@@ -54,6 +54,7 @@ No sale of data, advertising use or cross-app tracking. Optional calendar sharin
 
 ## Blog
 - [Blog](https://one-by.one/blog/): Guides to planning your day with an AI assistant and running the plan on iPhone.
+- [After Work Routine: Build a Realistic One With Claude](https://one-by.one/blog/after-work-routine/): An after work routine that fits your evening: copy one Claude prompt, see the real routine it built for a sample night, and run it one card at a time.
 - [ADHD Timer App 2026: 6 Picks, Free and Apple Watch](https://one-by.one/blog/adhd-timer-app/): ADHD timer app picks: Time Timer, Tiimo, Llama Life, Forest, Focus Keeper and Structured, with free plans, prices, and Apple Watch, Mac and Windows support.
 - [ChatGPT Calendar Integration: Google, iCloud, Outlook](https://one-by.one/blog/chatgpt-calendar-integration/): ChatGPT calendar integration for Google Calendar, iCloud and Outlook: how to connect each in Settings, Plugins, which plans have it, and fixes.
 - [Body Doubling App 2026: 7 Picks and Free Plans](https://one-by.one/blog/body-doubling-app/): Body doubling app picks for 1:1 video, groups or cleaning: Focusmate, dubbii, Flow Club, FLOWN, Deepwrk, Crews and Caveday, with free plans and prices.
