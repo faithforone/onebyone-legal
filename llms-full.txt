@@ -51,7 +51,7 @@ Per-tool commands (name onebyone, source = official documentation):
 - [VS Code with GitHub Copilot](https://code.visualstudio.com/docs/agents/reference/mcp-configuration): in .vscode/mcp.json, {"servers": {"onebyone": {"type": "http", "url": "https://mcp.one-by.one/mcp"}}}. Start the server in the editor and sign in.
 - [Gemini CLI](https://geminicli.com/docs/tools/mcp-server/): in ~/.gemini/settings.json or .gemini/settings.json, {"mcpServers": {"onebyone": {"httpUrl": "https://mcp.one-by.one/mcp"}}}; then run `/mcp auth onebyone` inside a Gemini CLI session.
 - [Windsurf / Cascade](https://docs.windsurf.com/windsurf/cascade/mcp): Cascade "..." Actions > MCPs > Open MCP config file; in mcp_config.json, {"mcpServers": {"onebyone": {"serverUrl": "https://mcp.one-by.one/mcp"}}}. The official guide covers the legacy Cascade agent.
-- [ChatGPT](https://developers.openai.com/plugins/deploy/connect-chatgpt): enable Developer mode if the account allows it, open Plugins, select +, name it one-by.one, enter the server URL, finish the OAuth sign-in, then select it in a new chat. Availability depends on plan and workspace policy.
+- [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774): one-by.one is listed in ChatGPT's plugin directory. Open its page (or Plugins → search one-by.one), tap Install, finish the sign-in and tap Allow.
 - [Claude web and Desktop](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp): Customize > Connectors > add a custom web connector, name it one-by.one, paste the server URL, choose sign-in authentication and automatic client registration if shown, complete OAuth, then enable it in the conversation.
 
 ## Subscription, trial and cancellation

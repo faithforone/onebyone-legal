@@ -46,7 +46,7 @@
    "inLanguage": "ko",
    "url": "https://one-by.one/ko/connect/",
    "mainEntityOfPage": "https://one-by.one/ko/connect/",
-   "dateModified": "2026-10-05",
+   "dateModified": "2026-12-07",
    "about": "Model Context Protocol",
    "publisher": {
     "@type": "Organization",
@@ -79,13 +79,27 @@
     <main class="shell doc guide">
       <div class="guide-body prose">
         <h1>AI 연결하기</h1>
-        <p class="lede">프롬프트 하나만 ChatGPT나 Claude에 붙여 넣으세요. 어디를 누르면 되는지 AI가 알려 줘요.</p>
+        <p class="lede">ChatGPT는 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">ChatGPT의 one-by.one 페이지</a>에서 설치하면 돼요. Claude는 프롬프트 하나만 붙여 넣으면 어디를 누르면 되는지 알려 줘요.</p>
 
-        <section id="start" aria-labelledby="start-h">
-          <h2 class="sr" id="start-h">연결하기</h2>
+        <section id="chatgpt-app" aria-labelledby="chatgpt-app-h">
+          <h2 id="chatgpt-app-h">ChatGPT</h2>
           <ol class="steps">
             <li>
-              <h3>이 프롬프트를 ChatGPT나 Claude에 붙여 넣어요</h3>
+              <h3><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">ChatGPT의 one-by.one</a>을 열고 ‘플러그인 설치’를 눌러요</h3>
+              <p>iPhone에서는 ChatGPT 앱으로 열려요.</p>
+            </li>
+            <li>
+              <h3>로그인하고 허용을 눌러요</h3>
+              <p>iPhone과 같은 one-by.one 계정으로 로그인하세요. 그다음 앱으로 돌아가면 돼요.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="start" aria-labelledby="start-h">
+          <h2 id="start-h">Claude와 다른 AI</h2>
+          <ol class="steps">
+            <li>
+              <h3>이 프롬프트를 Claude에 붙여 넣어요</h3>
               <div class="copy-block">
                 <pre class="wrap" tabindex="0" aria-label="프롬프트"><code id="connect-prompt">one-by.one을 너에게 연결하는 걸 도와줘. 이름이 one-by.one인 사용자 지정 커넥터이고 주소는 https://mcp.one-by.one/mcp 야. 지금 이 기기에서 어디를 눌러 추가하는지 한 단계씩 정확히 알려 줘. 내가 로그인하고 허용(Allow)을 누른 다음 one-by.one 앱으로 돌아갈게.</code></pre>
                 <button class="copy copy-main" type="button" data-copy="connect-prompt" hidden>프롬프트 복사</button>
@@ -129,7 +143,7 @@
           </div>
           <p class="note">Streamable HTTP, OAuth 로그인. API 키나 토큰은 필요 없어요. 기존 설정은 두고 onebyone 항목만 추가하세요. 토큰이나 클라이언트 비밀 값은 필요 없어요. 메뉴 이름은 버전마다 달라요.</p>
           <nav class="tabs" data-tabs aria-label="도구별 설정 안내"><a href="#chatgpt">ChatGPT</a><a href="#claude">Claude</a><a href="#claude-code">Claude Code</a><a href="#codex">Codex CLI</a><a href="#cursor">Cursor</a><a href="#vscode">VS Code</a><a href="#gemini">Gemini CLI</a><a href="#windsurf">Windsurf</a></nav>
-          <section class="tool" id="chatgpt"><h3>ChatGPT · Apps / Connectors</h3><ol><li>계정에서 허용하면 Developer mode를 켜세요(Settings → Security and login → Developer mode).</li><li>Plugins에서 +를 눌러 이름을 one-by.one으로 정하고 <code>https://mcp.one-by.one/mcp</code>을 입력하세요. 이전 버전에서는 Apps 또는 Connectors로 표시돼요.</li><li>로그인을 마친 뒤 새 대화의 도구 메뉴에서 선택하세요. 요금제와 워크스페이스 정책에 따라 사용 가능 여부가 달라져요.</li></ol><p class="src"><a href="https://developers.openai.com/plugins/deploy/connect-chatgpt">공식 문서</a></p></section>
+          <section class="tool" id="chatgpt"><h3>ChatGPT · 플러그인</h3><ol><li><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">ChatGPT의 one-by.one</a>을 여세요(플러그인 → one-by.one 검색).</li><li>‘플러그인 설치’를 누르고 one-by.one에 로그인한 뒤 허용을 누르세요.</li><li>ChatGPT에 one-by.one으로 오늘 계획을 짜 달라고 하세요.</li></ol><p class="src"><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">ChatGPT의 one-by.one</a></p></section>
           <section class="tool" id="claude"><h3>Claude · claude.ai / Desktop</h3><ol><li>Customize → Connectors에서 커스텀 웹 커넥터를 추가하세요.</li><li>이름은 one-by.one, 주소는 <code>https://mcp.one-by.one/mcp</code>로 입력하세요.</li><li>로그인 인증을 선택하고, 클라이언트 등록 방법이 보이면 자동 등록(Register automatically)을 선택하세요. 로그인을 마친 뒤 대화에서 커넥터를 켜세요.</li></ol><p>Claude Desktop도 같은 커넥터를 써요. Team·Enterprise에서는 관리자가 먼저 추가해야 할 수 있어요.</p><p class="src"><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">공식 문서</a></p></section>
           <section class="tool" id="claude-code"><h3>Claude Code</h3><p>터미널에서 실행하세요.</p><pre tabindex="0"><code>claude mcp add --transport http onebyone https://mcp.one-by.one/mcp</code></pre><p>그다음 대화에서 <code>/mcp</code>를 입력하고 onebyone을 선택해 브라우저에서 로그인하세요.</p><p class="src"><a href="https://code.claude.com/docs/en/mcp">공식 문서</a></p></section>
           <section class="tool" id="codex"><h3>Codex CLI</h3><p>터미널에서 서버를 추가하고 로그인하세요.</p><pre tabindex="0"><code>codex mcp add onebyone --url https://mcp.one-by.one/mcp

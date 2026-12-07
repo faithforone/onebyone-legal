@@ -44,7 +44,7 @@
    "inLanguage": "en",
    "url": "https://one-by.one/connect/",
    "mainEntityOfPage": "https://one-by.one/connect/",
-   "dateModified": "2026-10-05",
+   "dateModified": "2026-12-07",
    "about": "Model Context Protocol",
    "publisher": {
     "@type": "Organization",
@@ -77,13 +77,27 @@
     <main class="shell doc guide">
       <div class="guide-body prose">
         <h1>Connect your AI</h1>
-        <p class="lede">Paste one prompt into ChatGPT or Claude. Your AI shows you where to tap.</p>
+        <p class="lede">ChatGPT: install one-by.one from <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">its ChatGPT page</a>. Claude: paste one prompt and Claude shows you where to tap.</p>
 
-        <section id="start" aria-labelledby="start-h">
-          <h2 class="sr" id="start-h">Connect</h2>
+        <section id="chatgpt-app" aria-labelledby="chatgpt-app-h">
+          <h2 id="chatgpt-app-h">ChatGPT</h2>
           <ol class="steps">
             <li>
-              <h3>Paste this into ChatGPT or Claude</h3>
+              <h3>Open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">one-by.one in ChatGPT</a> and tap Install</h3>
+              <p>On iPhone the link opens the ChatGPT app.</p>
+            </li>
+            <li>
+              <h3>Sign in and tap Allow</h3>
+              <p>Use the same one-by.one account as on your iPhone. Then go back to the app.</p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="start" aria-labelledby="start-h">
+          <h2 id="start-h">Claude and other AIs</h2>
+          <ol class="steps">
+            <li>
+              <h3>Paste this into Claude</h3>
               <div class="copy-block">
                 <pre class="wrap" tabindex="0" aria-label="Prompt"><code id="connect-prompt">Help me connect one-by.one to you. It&#39;s a custom connector named one-by.one at https://mcp.one-by.one/mcp. Tell me exactly where to tap to add it on this device, one step at a time. I&#39;ll sign in and tap Allow, then go back to the one-by.one app.</code></pre>
                 <button class="copy copy-main" type="button" data-copy="connect-prompt" hidden>Copy the prompt</button>
@@ -127,7 +141,7 @@
           </div>
           <p class="note">Streamable HTTP, OAuth sign-in. No API key or token. Merge only the onebyone entry into your existing settings. No tokens or client secrets are needed. Menus vary by version.</p>
           <nav class="tabs" data-tabs aria-label="Setup guides"><a href="#chatgpt">ChatGPT</a><a href="#claude">Claude</a><a href="#claude-code">Claude Code</a><a href="#codex">Codex CLI</a><a href="#cursor">Cursor</a><a href="#vscode">VS Code</a><a href="#gemini">Gemini CLI</a><a href="#windsurf">Windsurf</a></nav>
-          <section class="tool" id="chatgpt"><h3>ChatGPT · Apps / Connectors</h3><ol><li>Turn on Developer mode if your account allows it (Settings → Security and login → Developer mode).</li><li>Open Plugins, select +, name it one-by.one and enter <code>https://mcp.one-by.one/mcp</code>. Older versions call this Apps or Connectors.</li><li>Finish the sign-in, then pick it from the tools menu in a new chat. Availability depends on your plan and workspace policy.</li></ol><p class="src"><a href="https://developers.openai.com/plugins/deploy/connect-chatgpt">Official guide</a></p></section>
+          <section class="tool" id="chatgpt"><h3>ChatGPT · Plugins</h3><ol><li>Open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">one-by.one in ChatGPT</a> (Plugins → search one-by.one).</li><li>Tap Install, sign in to one-by.one and tap Allow.</li><li>Ask ChatGPT to plan your day in one-by.one.</li></ol><p class="src"><a href="https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774">one-by.one in ChatGPT</a></p></section>
           <section class="tool" id="claude"><h3>Claude · claude.ai / Desktop</h3><ol><li>Open Customize → Connectors and add a custom web connector.</li><li>Name it one-by.one and enter <code>https://mcp.one-by.one/mcp</code>.</li><li>Choose sign-in authentication and automatic client registration if shown, finish the sign-in, then enable the connector in your conversation.</li></ol><p>Claude Desktop uses the same connector. Team and Enterprise workspaces may need an owner to add it first.</p><p class="src"><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Official guide</a></p></section>
           <section class="tool" id="claude-code"><h3>Claude Code</h3><p>Run in your terminal:</p><pre tabindex="0"><code>claude mcp add --transport http onebyone https://mcp.one-by.one/mcp</code></pre><p>Then run <code>/mcp</code> in a session, select onebyone and authenticate in the browser.</p><p class="src"><a href="https://code.claude.com/docs/en/mcp">Official guide</a></p></section>
           <section class="tool" id="codex"><h3>Codex CLI</h3><p>Add the server and sign in:</p><pre tabindex="0"><code>codex mcp add onebyone --url https://mcp.one-by.one/mcp

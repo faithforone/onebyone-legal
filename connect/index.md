@@ -51,14 +51,13 @@ Do not ask the user for an API key or token. Merge the `onebyone` entry into exi
 
 All commands use the server URL `https://mcp.one-by.one/mcp` and the name `onebyone`. Menus can vary by version. The source link for each tool is its official documentation.
 
-### ChatGPT (UI steps)
+### ChatGPT (plugin directory)
 
-Source: https://developers.openai.com/plugins/deploy/connect-chatgpt
+one-by.one is listed in ChatGPT's plugin directory: https://chatgpt.com/plugins/plugin_asdk_app_6ae983fb6f208191a27beca9b432b774
 
-1. Turn on Developer mode if the account allows it (Settings > Security and login > Developer mode).
-2. Open Plugins, select +, name the connection `one-by.one` and enter `https://mcp.one-by.one/mcp`. Older interfaces may call this Apps or Connectors.
-3. Create the connection and finish the one-by.one OAuth sign-in.
-4. Select it from the tools menu in a new chat. Availability depends on the plan and workspace policy.
+1. Open that page (on iPhone it opens the ChatGPT app), or in ChatGPT open Plugins and search for one-by.one.
+2. Tap Install, finish the one-by.one sign-in and tap Allow.
+3. Ask ChatGPT to plan the day in one-by.one.
 
 ### Claude web and Desktop (UI steps)
 
