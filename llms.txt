@@ -54,6 +54,7 @@ No sale of data, advertising use or cross-app tracking. Optional calendar sharin
 
 ## Blog
 - [Blog](https://one-by.one/blog/): Guides to planning your day with an AI assistant and running the plan on iPhone.
+- [5 Minute Posture Routine for Tech Neck: 3 Moves](https://one-by.one/blog/5-minute-posture-routine/): A 5 minute posture routine for desk and phone neck: chin tucks, a doorway stretch and wall angels, with times, and one prompt that makes it a daily habit.
 - [After Work Routine: Build a Realistic One With Claude](https://one-by.one/blog/after-work-routine/): An after work routine that fits your evening: copy one Claude prompt, see the real routine it built for a sample night, and run it one card at a time.
 - [ADHD Timer App 2026: 6 Picks, Free and Apple Watch](https://one-by.one/blog/adhd-timer-app/): ADHD timer app picks: Time Timer, Tiimo, Llama Life, Forest, Focus Keeper and Structured, with free plans, prices, and Apple Watch, Mac and Windows support.
 - [ChatGPT Calendar Integration: Google, iCloud, Outlook](https://one-by.one/blog/chatgpt-calendar-integration/): ChatGPT calendar integration for Google Calendar, iCloud and Outlook: how to connect each in Settings, Plugins, which plans have it, and fixes.
