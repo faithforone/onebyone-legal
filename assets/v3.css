@@ -792,8 +792,17 @@ h1 {
 
 .founders { padding: 0 26px 22px; }
 .founders-title { font-size: 18px; font-weight: 700; letter-spacing: -.035em; }
-.founders-note { margin-top: 3px; color: #c4c7cc; font-size: 16px; letter-spacing: -.02em; }
+.founders-note, .founders-count { margin-top: 3px; color: #c4c7cc; font-size: 16px; letter-spacing: -.02em; }
 
+.founders-bar {
+  height: 6px;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #34363c;
+}
+
+.founders-bar i { display: block; width: var(--taken, 0%); height: 100%; border-radius: 99px; background: var(--lime); }
 
 /* The app's own Start pill. */
 .start {

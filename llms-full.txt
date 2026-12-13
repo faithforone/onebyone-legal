@@ -55,7 +55,7 @@ Per-tool commands (name onebyone, source = official documentation):
 - [Claude web and Desktop](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp): Customize > Connectors > add a custom web connector, name it one-by.one, paste the server URL, choose sign-in authentication and automatic client registration if shown, complete OAuth, then enable it in the conversation.
 
 ## Subscription, trial and cancellation
-The product is a paid subscription from launch, with no free tier. The United States price is US$9.99/year, the launch price for subscriptions started by January 31, 2027, kept while subscribed. 7-day free trial for eligible new subscribers, as determined by the App Store. There is no monthly plan. The App Store purchase screen shows local pricing, eligibility and renewal terms. The introductory offer requires an App Store payment method; Apple handles payment and one-by.one does not receive payment-card details.
+The product is a paid subscription from launch, with no free tier. The United States price is US$9.99/year, the launch price for the first 200 subscribers, kept while subscribed. 7-day free trial for eligible new subscribers, as determined by the App Store. There is no monthly plan. The App Store purchase screen shows local pricing, eligibility and renewal terms. The introductory offer requires an App Store payment method; Apple handles payment and one-by.one does not receive payment-card details.
 
 Subscriptions renew automatically unless cancelled through Apple at least 24 hours before the trial or period ends. Apple handles purchases, renewals, cancellation and refund requests. Account deletion does not cancel an Apple subscription.
 

@@ -14,6 +14,29 @@
   const move = (node, y) => { node.style.transform = `translate3d(0,${y}px,0)`; };
   const setText = (node, text) => { if (node.textContent !== text) node.textContent = text; };
 
+  // Founders' places (data-places on the card, 200 since 12-14): the bar and the count show only from 50 taken.
+  const founders = $("[data-founders]");
+  if (founders) {
+    fetch("https://uaiszwblgrohzwucqbdb.supabase.co/functions/v1/founders")
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => {
+        if (!data || !Number.isInteger(data.taken) || data.taken < 50) return;
+        const places = Number(founders.dataset.places) || data.places;
+        const taken = Math.min(data.taken, places);
+        const bar = $(".founders-bar", founders);
+        bar.style.setProperty("--taken", `${(taken / places) * 100}%`);
+        bar.hidden = false;
+        const count = $(".founders-count", founders);
+        const number = new Intl.NumberFormat(count.dataset.numberLocale);
+        count.textContent = count.dataset.countText
+          .replace("{taken}", number.format(taken))
+          .replace("{places}", number.format(places))
+          .replace("{left}", number.format(places - taken));
+        count.hidden = false;
+      })
+      .catch(() => {});
+  }
+
   if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
 
   // Small scenes: play once, a little after the tile is properly on screen.

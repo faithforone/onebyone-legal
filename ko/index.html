@@ -92,7 +92,7 @@
             "price": "17000",
             "priceCurrency": "KRW",
             "url": "https://apps.apple.com/app/id6766732077",
-            "description": "한국 App Store 기준. 2027년 1월 31일까지 시작한 구독의 출시 가격, 구독하는 동안 그대로. App Store가 정한 신규 구독자는 7일 무료 체험.",
+            "description": "한국 App Store 기준. 첫 구독자 200명 출시 가격, 구독하는 동안 그대로. App Store가 정한 신규 구독자는 7일 무료 체험.",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
               "price": "17000",
@@ -131,7 +131,7 @@
               "name": "요금과 무료 체험이 궁금해요.",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "한국 App Store 기준 연 17,000원이에요. 2027년 1월 31일까지 시작한 구독에 적용되는 출시 가격이고, 구독하는 동안 그대로예요. 대상 신규 구독자는 7일 무료로 체험할 수 있어요. 체험 대상과 실제 결제 금액, 갱신 조건은 해당 국가의 App Store에서 확인하세요. 요금제는 연간 하나예요. 무료 요금제는 없어요. 체험이 끝나면 유료 기능과 AI 연결에는 구독이 필요해요. 기존 데이터는 구독 없이도 읽을 수 있어요."
+                "text": "한국 App Store 기준 연 17,000원이에요. 첫 구독자 200명을 위한 출시 가격이고, 구독하는 동안 그대로예요. 대상 신규 구독자는 7일 무료로 체험할 수 있어요. 체험 대상과 실제 결제 금액, 갱신 조건은 해당 국가의 App Store에서 확인하세요. 요금제는 연간 하나예요. 무료 요금제는 없어요. 체험이 끝나면 유료 기능과 AI 연결에는 구독이 필요해요. 기존 데이터는 구독 없이도 읽을 수 있어요."
               }
             },
             {
@@ -163,9 +163,9 @@
       ]
     }</script>
     <link rel="stylesheet" href="/assets/site.css?v=796e284f48">
-    <link rel="stylesheet" href="/assets/v3.css?v=3823c683c5">
+    <link rel="stylesheet" href="/assets/v3.css?v=b5847c4e50">
     <script src="/assets/language.js?v=a2e50e227b"></script>
-    <script src="/assets/v3.js?v=d90cb78420" defer></script>
+    <script src="/assets/v3.js?v=75a6f0fc11" defer></script>
     <script src="/assets/analytics.js?v=d63da2fd64" defer></script>
   </head>
   <body>
@@ -371,7 +371,7 @@
           </details>
           <details>
             <summary><h3>요금과 무료 체험이 궁금해요.</h3></summary>
-            <p>한국 App Store 기준 연 17,000원이에요. 2027년 1월 31일까지 시작한 구독에 적용되는 출시 가격이고, 구독하는 동안 그대로예요. 대상 신규 구독자는 7일 무료로 체험할 수 있어요. 체험 대상과 실제 결제 금액, 갱신 조건은 해당 국가의 App Store에서 확인하세요. 요금제는 연간 하나예요. 무료 요금제는 없어요. 체험이 끝나면 유료 기능과 AI 연결에는 구독이 필요해요. 기존 데이터는 구독 없이도 읽을 수 있어요.</p>
+            <p>한국 App Store 기준 연 17,000원이에요. 첫 구독자 200명을 위한 출시 가격이고, 구독하는 동안 그대로예요. 대상 신규 구독자는 7일 무료로 체험할 수 있어요. 체험 대상과 실제 결제 금액, 갱신 조건은 해당 국가의 App Store에서 확인하세요. 요금제는 연간 하나예요. 무료 요금제는 없어요. 체험이 끝나면 유료 기능과 AI 연결에는 구독이 필요해요. 기존 데이터는 구독 없이도 읽을 수 있어요.</p>
           </details>
           <details>
             <summary><h3>구독은 어떻게 해지하나요?</h3></summary>
@@ -395,9 +395,11 @@
             <p class="price-after">이후 연 17,000원</p>
           </div>
           <div class="price-stub">
-            <div class="founders">
-              <p class="founders-title">2027년 1월 31일까지 출시 가격</p>
+            <div class="founders" data-founders data-places="200">
+              <p class="founders-title">첫 구독자 200명 출시 가격</p>
               <p class="founders-note">구독하는 동안 그대로예요.</p>
+              <div class="founders-bar" aria-hidden="true" hidden><i></i></div>
+              <p class="founders-count" data-number-locale="ko-KR" data-count-text="{places}자리 중 {left}자리 남았어요" hidden></p>
             </div>
             <a class="start" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=home-ko-v3&amp;mt=8">7일 무료 체험<span class="start-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></a>
           </div>
