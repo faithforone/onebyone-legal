@@ -61,6 +61,14 @@ one-by.one is listed in ChatGPT's plugin directory: https://chatgpt.com/plugins/
 
 ### Claude web and Desktop (UI steps)
 
+one-by.one is listed in Claude's connector directory: https://claude.ai/directory/one-by-one
+
+1. Open that page and connect it (a free Claude account works).
+2. Finish the one-by.one sign-in and tap Allow.
+3. Ask Claude to plan the day in one-by.one.
+
+To add it by hand as a custom connector instead:
+
 Source: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
 
 1. Open Customize > Connectors and add a custom web connector.
