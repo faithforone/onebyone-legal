@@ -14,27 +14,6 @@
   const move = (node, y) => { node.style.transform = `translate3d(0,${y}px,0)`; };
   const setText = (node, text) => { if (node.textContent !== text) node.textContent = text; };
 
-  // Founders' places: the bar and the count show only once the count is worth showing.
-  const founders = $("[data-founders]");
-  if (founders) {
-    fetch("https://uaiszwblgrohzwucqbdb.supabase.co/functions/v1/founders")
-      .then((response) => (response.ok ? response.json() : null))
-      .then((data) => {
-        if (!data || !Number.isInteger(data.taken) || data.taken < 50) return;
-        const bar = $(".founders-bar", founders);
-        bar.style.setProperty("--taken", `${Math.min(100, (data.taken / data.places) * 100)}%`);
-        bar.hidden = false;
-        const count = $(".founders-count", founders);
-        const number = new Intl.NumberFormat(count.dataset.numberLocale);
-        count.textContent = count.dataset.countText
-          .replace("{taken}", number.format(data.taken))
-          .replace("{places}", number.format(data.places))
-          .replace("{left}", number.format(data.places - data.taken));
-        count.hidden = false;
-      })
-      .catch(() => {});
-  }
-
   if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
 
   // Small scenes: play once, a little after the tile is properly on screen.

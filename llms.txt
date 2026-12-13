@@ -34,7 +34,7 @@ Instructions for each client: https://one-by.one/connect/index.md
 ```
 
 ## Pricing
-Pricing in the United States: US$9.99/year, the launch price for the first 1,000 subscribers, kept while subscribed. 7-day free trial for eligible new subscribers, as determined by the App Store. No monthly plan, no free tier. The App Store shows local pricing, eligibility and renewal terms. Existing data stays readable when a subscription lapses; paid features and AI connections need a subscription. Cancel renewal through Apple at least 24 hours before the trial or period ends.
+Pricing in the United States: US$9.99/year, the launch price for subscriptions started by January 31, 2027, kept while subscribed. 7-day free trial for eligible new subscribers, as determined by the App Store. No monthly plan, no free tier. The App Store shows local pricing, eligibility and renewal terms. Existing data stays readable when a subscription lapses; paid features and AI connections need a subscription. Cancel renewal through Apple at least 24 hours before the trial or period ends.
 
 ## Privacy
 No sale of data, advertising use or cross-app tracking. Optional calendar sharing is off until you choose calendars; the connected AI can receive the next seven days of selected event titles and times. Hide event names substitutes “Busy” for event names. Connected AI clients receive saved content requested by tools under the permissions you approve; their own policies and settings apply. See the privacy policy for encryption, operator access, retention, deletion and sharing limits.
