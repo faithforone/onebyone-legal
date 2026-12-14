@@ -1,0 +1,113 @@
+.shell { --content: 1040px }
+body { word-break: normal }
+svg { fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round }
+.button-small { gap:8px }
+.intro { margin: clamp(32px,5vw,68px) 0 32px }
+h1 { font-size:clamp(36px,5.4vw,66px); line-height:1.02; letter-spacing:-.065em; text-wrap:balance }
+.intro p { color:var(--muted); margin-top:16px; font-size:clamp(16px,2vw,19px); letter-spacing:-.025em }
+#planner { display:grid; grid-template-columns:1.1fr 1fr; gap:24px; align-items:start }
+.editor, #plan { min-width:0; border-radius:28px; padding:clamp(20px,3vw,34px) }
+.editor { background:#f5f6f7 }
+.line, .times, .row, #plan li, .duration, button, footer { display:flex; align-items:center; gap:10px }
+.line { justify-content:space-between }
+h2 { font-size:24px; letter-spacing:-.045em; line-height:1.18 }
+button,input { color:inherit; font:inherit; background:none; border:0; min-width:0; padding:0 }
+button { cursor:pointer; min-height:40px; justify-content:center; font-weight:600; font-size:14px; line-height:1.2; letter-spacing:-.015em; border-radius:10px }
+button:disabled { cursor:default; opacity:.32 }
+button:not(:disabled):hover { text-decoration:underline }
+button svg { width:18px; height:18px }
+.times { margin:13px 0 24px; gap:16px }
+.times label { flex:1; min-width:0; font-size:13px; font-weight:600; color:var(--muted) }
+.times span { margin-top:26px; color:var(--muted); font-size:22px }
+input[type=time],.row { border-radius:14px; background:white; border:1px solid #e2e4e6; box-shadow:0 2px 2px #17181b04 }
+input[type=time] { display:block; font-size:17px; width:100%; min-height:51px; margin-top:6px; color:var(--ink); padding:0 12px; appearance:none }
+.hint { font-size:14px; color:var(--muted); line-height:1.4 }
+#tasks { margin:16px 0 5px }
+.row { margin-bottom:8px; gap:2px; padding:4px 2px }
+.row:focus-within, input[type=time]:focus { border-color:#757a81 }
+.row button { width:34px; flex:none; color:#565c65 }
+.row button:hover { background:var(--paper) }
+.row input { min-height:42px; border-radius:6px; font-size:16px; letter-spacing:-.025em }
+.row input:focus-visible { outline-offset:0 }
+.name { flex:1; width:0; padding:0 2px }
+.duration { gap:4px; font-size:13px; color:var(--muted); border-left:1px solid var(--line); padding-right:3px }
+.duration input { width:47px; text-align:right; appearance:textfield; color:var(--ink); font-weight:600 }
+.duration input::-webkit-inner-spin-button { appearance:none }
+#add span { font-size:20px }
+.privacy { border-top:1px solid #dfe1e4; margin-top:15px; padding-top:18px; font-size:13px }
+.mobile { display:none }
+#plan { background:linear-gradient(148deg,#2a2b2e,#161719 88%); color:white; box-shadow:0 16px 35px -19px #17181b70; overflow-wrap:anywhere }
+#plan :focus-visible { outline-color:var(--lime) }
+#plan h2 { font-size:19px }
+#print { border:1px solid #ffffff4d; padding:0 14px; border-radius:24px; gap:7px }
+#summary { font-size:clamp(24px,3.3vw,36px); line-height:1.12; margin:23px 0 18px; font-weight:650; letter-spacing:-.05em }
+#scale { display:flex; height:12px; overflow:hidden; gap:3px; border-radius:8px }
+#scale span { background:var(--lime) }
+#scale i { background:#515256 }
+#window, #completed { color:#c5c7ca; font-size:14px; margin:10px 0 24px }
+#completed:empty { margin:0 }
+#plan h3 { font-size:14px; font-weight:600; color:#d1d3d6 }
+#focus,#undo { color:var(--lime) }
+#plan li { padding:14px 0; gap:14px; border-bottom:1px solid #ffffff23; font-size:17px; letter-spacing:-.02em }
+#plan li strong { font-weight:560; line-height:1.3; display:block }
+#plan li span { white-space:nowrap; margin-left:auto; font-size:14px; color:#d1d3d6 }
+#plan small { display:block; margin-top:3px; color:#c5c7ca; font-size:14px; font-variant-numeric:tabular-nums }
+#queue button { flex:none; width:27px; min-height:27px; border:2px solid var(--lime); border-radius:50%; position:relative; font-size:18px }
+#queue button::before { content:""; position:absolute; inset:-8px }
+#queue [aria-checked=true] { background:var(--lime); color:black }
+#queue [aria-checked=true]+div strong { text-decoration:line-through; opacity:.7 }
+#overflow { margin-top:26px }
+#later li:last-child { border:0; padding-bottom:0 }
+#plan.single li.offstage, #plan.single #overflow { display:none }
+#plan.single li { min-height:144px; font-size:25px }
+.guide { max-width:660px; margin:clamp(50px,7vw,84px) auto; line-height:1.65; font-size:17px }
+.guide h2 { margin:36px 0 12px }
+.guide p+p { margin-top:14px }
+.guide a { text-underline-offset:3px }
+footer { border-top:1px solid var(--line); padding:30px 0 50px; gap:22px; font-size:14px }
+footer a:first-child { margin-right:auto; font-weight:700; text-decoration:none }
+@media(max-width:900px) {
+  .shell { --content:620px }
+  #planner { grid-template-columns:100%; gap:16px }
+  .mobile { display:inline-block; font-size:15px; margin-top:12px; font-weight:600; text-underline-offset:3px }
+}
+@media(max-width:480px) {
+  .shell { --gutter:14px }
+  .intro { margin:28px 4px 22px }
+  .editor,#plan { padding:17px; border-radius:22px }
+  .row button { width:30px }
+  .times { gap:7px }
+  input[type=time] { padding:0 5px; font-size:16px }
+  .guide { padding:0 5px }
+  .duration input { width:41px }
+  .name { text-overflow:ellipsis }
+  #plan li { gap:10px }
+}
+@media print {
+  .topbar,.editor,.guide,footer,.finished,#plan button:not([role=checkbox]),.intro p,#scale { display:none }
+  #planner,#plan.single #overflow:not([hidden]) { display:block }
+  #plan.single li.offstage { display:flex }
+  #plan,#plan * { color:black!important; background:none; box-shadow:none; border-color:#888!important }
+  #plan { padding:0 }
+  .shell { width:100% }
+  .intro { margin:0 0 12px }
+  h1 { font-size:26px }
+  #plan li,#plan.single li { break-inside:avoid; min-height:0; padding:9px 0; font-size:16px }
+  #summary { margin:10px 0; font-size:22px }
+  #plan h3 { break-after:avoid }
+}
+@media(max-width:370px) {
+  input[type=time]::-webkit-calendar-picker-indicator { margin:0; padding:0; width:13px }
+  input[type=time] { padding:0 2px }
+  .times { gap:4px }
+}
+@media screen {
+  #planner:has(.single) { display:block; max-width:540px; margin:auto }
+  #planner:has(.single) .editor { display:none }
+}
+@page { margin:16mm }
+@media print {
+  #plan.single #fits { font-size:0 }
+  #plan.single #fits::after { content:"Planned tasks"; font-size:14px }
+  #plan li { align-items:flex-start }
+}

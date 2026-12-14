@@ -53,6 +53,7 @@ No sale of data, advertising use or cross-app tracking. Optional calendar sharin
 - [Terms of Use](https://one-by.one/terms/): Accounts, subscriptions, trial eligibility and cancellation.
 
 ## Blog
+- [Free ADHD to-do list template](https://one-by.one/tools/adhd-to-do-list-template/): Plan tasks before a deadline, focus on one at a time or print a blank PDF. No account required.
 - [Blog](https://one-by.one/blog/): Guides to planning your day with an AI assistant and running the plan on iPhone.
 - [After Work Routine: Build a Realistic One With Claude](https://one-by.one/blog/after-work-routine/): An after work routine that fits your evening: copy one Claude prompt, see the real routine it built for a sample night, and run it one card at a time.
 - [ADHD Timer App 2026: 6 Picks, Free and Apple Watch](https://one-by.one/blog/adhd-timer-app/): ADHD timer app picks: Time Timer, Tiimo, Llama Life, Forest, Focus Keeper and Structured, with free plans, prices, and Apple Watch, Mac and Windows support.
@@ -75,7 +76,7 @@ No sale of data, advertising use or cross-app tracking. Optional calendar sharin
 - [Structured App Alternative: 5 Apps, Free and Android](https://one-by.one/blog/structured-app-alternative/): Structured app alternative picks: TickTick, Google Calendar and TimeTune from Reddit, plus Tiimo, Sunsama, free and Android options and an AI-planned app.
 - [Motion App Review 2026: What Reddit and App Store Users Say](https://one-by.one/blog/motion-app-review/): We read Motion’s 500 latest US App Store reviews and Reddit threads. Users love the auto-scheduling; low reviews blame the price, support and the mobile app.
 - [Sunsama Review 2026: What Reddit Users Say](https://one-by.one/blog/sunsama-review/): Sunsama review from Reddit: users love the calm daily ritual but report the price, a weaker phone app and planning still left to you. Plus an alternative.
-- [ADHD To-Do List App: What Reddit Recommends](https://one-by.one/blog/adhd-to-do-list-app/): ADHD to-do list apps Reddit recommends, the complaints users repeat, why preferences clash, and an iPhone app that shows one card at a time.
+- [ADHD To-Do List Apps for Days That Run Late](https://one-by.one/blog/adhd-to-do-list-app/): Compare ADHD to-do list apps by what happens when a meeting runs late. See free features, Reddit feedback and a printable plan for the next 30 minutes.
 - [Daily routine app for iPhone: real user reviews](https://one-by.one/blog/daily-routine-app-iphone/): Routinery, Tiimo and Structured on iPhone: what users report, from removed routines to blank widgets, and a routine app where your own AI plans the day.
 - [How to use Claude to plan your day](https://one-by.one/blog/plan-your-day-with-claude/): A copyable prompt to plan your day with Claude, the real plan Claude made from a sample day, connecting your calendar, and running the plan on iPhone as cards.
 - [ChatGPT Daily Planner Prompt: 5 to Copy + a Real Plan](https://one-by.one/blog/chatgpt-daily-planner-prompt/): A ChatGPT daily planner prompt to copy, the real plan it made from one day, and four more prompts for habits, travel, students and shift workers.

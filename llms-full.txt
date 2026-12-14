@@ -70,6 +70,7 @@ No sale of data, advertising use or cross-app tracking. Text entered into plans,
 - [Connect instructions (Markdown)](https://one-by.one/connect/index.md): server URL, permissions, limits and per-tool commands.
 - [MCP custom connector](https://mcp.one-by.one/mcp): the server URL to add in an AI client.
 - [About](https://one-by.one/about/): who makes one-by.one and how the blog posts are written.
+- [Free ADHD to-do list template](https://one-by.one/tools/adhd-to-do-list-template/): Plan tasks before a deadline, focus on one at a time or print a blank PDF. No account required.
 - [Blog](https://one-by.one/blog/): guides to planning a day with an AI assistant and running it on iPhone.
 - [Concise overview](https://one-by.one/llms.txt): the short version of this file.
 - [Support](https://one-by.one/support/): connection, subscription and deletion help.
