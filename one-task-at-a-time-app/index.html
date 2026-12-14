@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light">
     <meta name="theme-color" content="#ffffff">
     <title>One Task at a Time App for iPhone | one-by.one</title>
-    <meta name="description" content="A one task at a time app for iPhone. Your AI plans the day; your phone shows one card, and Done brings the next.">
+    <meta name="description" content="Try a one task at a time app for iPhone. See how one-by.one turns a ChatGPT or Claude plan into cards, or try the free prompt first.">
     <link rel="canonical" href="https://one-by.one/one-task-at-a-time-app/">
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -15,7 +15,7 @@
     <meta property="og:site_name" content="one-by.one">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="One Task at a Time App for iPhone | one-by.one">
-    <meta property="og:description" content="A one task at a time app for iPhone. Your AI plans the day; your phone shows one card, and Done brings the next.">
+    <meta property="og:description" content="Try a one task at a time app for iPhone. See how one-by.one turns a ChatGPT or Claude plan into cards, or try the free prompt first.">
     <meta property="og:url" content="https://one-by.one/one-task-at-a-time-app/">
     <meta property="og:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
     <meta property="og:image:type" content="image/png">
@@ -24,7 +24,7 @@
     <meta property="og:image:alt" content="one-by.one: the card to do now, Build the deck, 25:00, with a Done button.">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="One Task at a Time App for iPhone | one-by.one">
-    <meta name="twitter:description" content="A one task at a time app for iPhone. Your AI plans the day; your phone shows one card, and Done brings the next.">
+    <meta name="twitter:description" content="Try a one task at a time app for iPhone. See how one-by.one turns a ChatGPT or Claude plan into cards, or try the free prompt first.">
     <meta name="twitter:image" content="https://one-by.one/assets/og.png?v=62cf03ff7d">
     <meta name="twitter:image:alt" content="one-by.one: the card to do now, Build the deck, 25:00, with a Done button.">
     <script type="application/ld+json">{
@@ -35,7 +35,7 @@
       "@id": "https://one-by.one/one-task-at-a-time-app/#page",
       "url": "https://one-by.one/one-task-at-a-time-app/",
       "name": "One Task at a Time App for iPhone | one-by.one",
-      "description": "A one task at a time app for iPhone. Your AI plans the day; your phone shows one card, and Done brings the next.",
+      "description": "Try a one task at a time app for iPhone. See how one-by.one turns a ChatGPT or Claude plan into cards, or try the free prompt first.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://one-by.one/#website"
@@ -43,7 +43,7 @@
       "about": {
         "@id": "https://one-by.one/#app"
       },
-      "dateModified": "2026-11-27"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "MobileApplication",
@@ -126,10 +126,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why one task at a time instead of a list?",
+          "name": "Do I have to pick the next task every time?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A list shows everything and asks you to choose. A card shows one thing and asks you to start. The choosing is done once, by your AI, when it plans the day."
+            "text": "No. When you plan with ChatGPT or Claude, your assistant puts the tasks in order. Finish a card in one-by.one and the next one appears on your iPhone. You can still open the full plan."
           }
         },
         {
@@ -195,6 +195,8 @@
     <link rel="stylesheet" href="/assets/site.css?v=796e284f48">
     <link rel="stylesheet" href="/assets/v3.css?v=b5847c4e50">
     <link rel="stylesheet" href="/assets/lp.css?v=d2a9496178">
+    <link rel="stylesheet" href="/assets/next-task.css?v=9a04d1bf07">
+    <script src="/assets/next-task.js?v=5696e5e51e" defer></script>
     <script src="/assets/v3.js?v=75a6f0fc11" defer></script>
     <script src="/assets/analytics.js?v=77b5813f5b" defer></script>
   </head>
@@ -220,9 +222,10 @@
         <div class="hero-copy">
           <p class="eyebrow">One task at a time app for iPhone · Works with ChatGPT and Claude</p>
           <h1 id="hero-heading">A one task at a time app.<br>Your AI picks the next one.</h1>
-          <p class="hero-lede">Tell ChatGPT or Claude what’s on today. one-by.one shows one card at a time: start it, finish it, and the next one is already there.</p>
+          <p class="hero-lede">Give ChatGPT or Claude your list. On iPhone, one-by.one shows just the task at hand. Use Done to see what’s next without opening the full list.</p>
           <div class="hero-cta">
             <a class="button" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=lp-one-en&amp;mt=8">Try free for 7 days</a>
+            <a class="next-link" href="#one-at-a-time">Try the example</a>
           </div>
         </div>
 
@@ -279,6 +282,37 @@
           </div>
           <button class="demo-pause" type="button" data-pause="Pause" data-play="Play" aria-label="Pause" hidden></button>
         </div>
+      </section>
+
+      <section class="shell next-guide" id="one-at-a-time" aria-labelledby="next-heading">
+        <h2 id="next-heading">Can I see just one task without losing the rest?</h2>
+        <p>Yes. Give ChatGPT or Claude your list once. Ask for one action and tell it what to do if you get stuck. Keep your original list so you can check what’s left.</p>
+        <p>Say you have ten minutes before you leave. Jo needs the room number, your charger is still plugged in and a report is due tomorrow. What if the room hasn’t been assigned yet?</p>
+        <div class="next-grid">
+          <div id="next-example" hidden>
+            <p class="next-kicker">Try the example · 10 minutes before leaving</p>
+            <div role="status" aria-atomic="true">
+              <h3 id="next-title">Text Jo the room number</h3>
+              <p id="next-note">Check the booking email. Did you find the number and send it?</p>
+            </div>
+            <div class="next-actions">
+              <button id="next-first" type="button">Sent</button>
+              <button id="next-second" type="button">Still waiting</button>
+              <button id="next-reset" type="button" hidden>Start over</button>
+            </div>
+          </div>
+          <div>
+            <p class="next-kicker">Prompt for ChatGPT or Claude · No app needed</p>
+            <p id="next-text">I have 10 minutes before I leave. Pick one action that fits. Show only that action. When I say “done,” give me the next one. If I say “blocked,” keep that task open. Give me another action, then bring the blocked task back when I reply “done.” Wait for my reply after each step. Here’s my list.</p>
+            <div class="next-actions">
+              <button id="next-copy" type="button" hidden>Copy prompt</button>
+              <span id="next-status" role="status"></span>
+            </div>
+          </div>
+        </div>
+        <p>Change the ten minutes to your own limit and paste your tasks underneath. Set a departure alarm on your phone. The chat waits for you to reply.</p>
+        <p><strong>Already know the order?</strong> Enter your tasks in the <a href="/tools/adhd-to-do-list-template/#planner">free web planner</a> and choose “One at a time.” If you already use TickTick and just need a timer, open the task and choose <a href="https://help.ticktick.com/articles/7055782010496745472">Start Focus</a>.</p>
+        <p><strong>Want the next task on your iPhone?</strong> With <a href="/connect/">ChatGPT or Claude connected to one-by.one</a>, ask your assistant to save the plan to the app. Your iPhone shows the current task. Done brings up the next card. If you’re waiting for the room number, use Later to put the card aside. The iPhone app requires a subscription.</p>
       </section>
 
       <section class="shell three" aria-labelledby="three-heading">
@@ -346,8 +380,8 @@
         <h2 id="faq-heading">Questions</h2>
         <div class="faq-list">
           <details>
-            <summary><h3>Why one task at a time instead of a list?</h3></summary>
-            <p>A list shows everything and asks you to choose. A card shows one thing and asks you to start. The choosing is done once, by your AI, when it plans the day.</p>
+            <summary><h3>Do I have to pick the next task every time?</h3></summary>
+            <p>No. When you plan with ChatGPT or Claude, your assistant puts the tasks in order. Finish a card in one-by.one and the next one appears on your iPhone. You can still open the full plan.</p>
           </details>
           <details>
             <summary><h3>Can I still see what’s coming?</h3></summary>
