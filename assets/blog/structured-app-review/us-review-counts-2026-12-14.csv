@@ -1,0 +1,14 @@
+source,store,from,through,population,measure,count,denominator
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,feed_entries,1_star,69,500
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,feed_entries,2_star,36,500
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,feed_entries,3_star,36,500
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,feed_entries,4_star,59,500
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,feed_entries,5_star,300,500
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,one_two_star_entries,removed_text,1,105
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_one_two_star,paid_repeats,24,104
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_one_two_star,ai_mention,14,104
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_one_two_star,crash_or_freeze,5,104
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_one_two_star,heat_or_battery,3,104
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_one_two_star,missed_alerts,3,104
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_texts_screened,completed_cancellation,2,499
+https://one-by.one/blog/structured-app-review/#app-store,US,2026-03-16,2026-12-12,readable_texts_screened,planned_cancellation,1,499
