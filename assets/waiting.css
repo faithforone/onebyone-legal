@@ -1,0 +1,60 @@
+#calculator { margin:28px 0; word-break:normal; font-variant-numeric:tabular-nums }
+#calculator h2 { margin:0 0 16px; font-size:clamp(23px,5vw,29px) }
+#calculator h3 { margin:0; font-size:19px }
+#calculator p { margin:0; font-size:16px; line-height:1.45 }
+#calculator small { font-size:14px; color:var(--muted); line-height:1.4 }
+#calculator :is(button,input) { cursor:pointer; font:inherit; font-size:16px; background:white; padding:8px; border-radius:11px; border:1px solid #cfd1d5; min-height:44px; max-width:100%; min-width:0; color:var(--ink) }
+#calculator button { font-size:14px; font-weight:620; padding-inline:12px }
+#calculator button:hover { background:#edf2df }
+#calculator input:not([type=checkbox]) { width:100%; display:block; margin-top:5px; font-weight:500 }
+#calculator input:disabled { opacity:.55 }
+#calculator input[type=checkbox] { margin:0 6px 0 0; width:17px; height:17px; min-height:0; padding:0; accent-color:var(--ink) }
+#calculator .panes { display:grid; grid-template-columns:1.05fr 1fr; gap:12px }
+#calculator .pane { padding:18px; border-radius:22px; min-width:0; background:var(--paper) }
+#calculator .controls { display:flex; justify-content:space-between; gap:6px; align-items:center; flex-wrap:wrap }
+#calculator label { display:block; font-size:14px; font-weight:580; min-width:0 }
+#calculator .pair,#calculator .durations { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:10px }
+#calculator .durations { grid-template-columns:repeat(3,minmax(0,1fr)); margin:0 0 12px }
+#calculator .toggles { display:flex; justify-content:space-between; gap:4px; flex-wrap:wrap }
+#calculator .toggles label { display:flex; align-items:center; cursor:pointer; min-height:44px }
+#calculator .result { background:#1b1d20; color:white; display:flex; flex-direction:column; justify-content:space-between; gap:15px; padding:22px }
+#calculator .result small { color:#d3d6db }
+#room { font-size:clamp(28px,4.8vw,34px); letter-spacing:-.045em; color:var(--lime); line-height:1.1; margin:8px 0; display:block }
+#calculator .band { display:flex; gap:3px; overflow:hidden; height:14px; border-radius:5px; margin-bottom:14px }
+#calculator .band i { flex:0 1 0%; background:var(--lime) }
+#calculator .band i:nth-child(2),#times dl div:first-child dt::before { background:#f7d692 }
+#calculator .band i:nth-child(3),#departure dt::before { background:#9ed9fa }
+#calculator .band i:nth-child(4),#times dl div:last-child dt::before { background:#adb1ba }
+#times dl,#times dd { margin:0 }
+#times dl div { display:flex; justify-content:space-between; border-top:1px solid #42444a; padding:8px 0; gap:8px; align-items:baseline; font-size:15px }
+#times dt::before { content:""; width:9px; height:9px; border-radius:50%; display:inline-block; margin-right:7px }
+#times dt { margin:0; font-weight:500 }
+#times dd { color:inherit; font-weight:650; text-align:right }
+#calculator .ideas { margin-top:12px }
+#calculator .choice { display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 }
+#calculator .choice button { border-radius:24px }
+#calculator [aria-pressed=true] { background:var(--ink); color:white; border-color:var(--ink) }
+#calculator .idea { border-left:4px solid #9cbd32; padding-left:14px }
+#calculator .idea small { display:block; margin-top:6px }
+#calculator .actions { justify-content:flex-start; margin-top:12px; font-size:14px }
+#calculator .fine { display:block; margin-top:12px }
+@media(max-width:739px) {
+  #calculator .panes { grid-template-columns:1fr }
+  #calculator .pane { padding:16px }
+  #calculator .choice button { padding-inline:10px }
+}
+@media(max-width:373px) {
+  #calculator .pane { padding:12px }
+  #calculator .durations label { font-size:12px }
+  #calculator input[type=time] { padding-inline:2px }
+}
+@media print {
+  .topbar,.footer,.more,.crumbs,.prose > :not(#calculator,h1),#calculator button,#calculator .fine,#calculator .actions,#calculator .choice { display:none!important }
+  .doc,.doc-col,.shell { width:auto; padding:0; margin:0 }
+  .doc h1 { font-size:24px }
+  #calculator .result { background:white; color:black; border:1px solid #aaa }
+  #calculator .result small,#room { color:black }
+  #calculator .pane { break-inside:avoid; padding:12px }
+  #calculator .band { print-color-adjust:exact }
+  #calculator .panes { grid-template-columns:1fr 1fr }
+}
