@@ -1,0 +1,16 @@
+source_url,storefront,first_review_date,last_review_date,sample,measure,category,review_count,sample_size
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,all_written_reviews,star_distribution,1 star,140,500
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,all_written_reviews,star_distribution,2 stars,49,500
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,all_written_reviews,star_distribution,3 stars,41,500
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,all_written_reviews,star_distribution,4 stars,54,500
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,all_written_reviews,star_distribution,5 stars,216,500
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,selected_issue,AI,69,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,selected_issue,Bugs,60,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,selected_issue,Billing,54,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,selected_issue,Missing features,40,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,selected_issue,Complexity,38,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,intersection,AI AND Bugs,28,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,intersection,AI AND Billing,12,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,intersection,Bugs AND Billing,9,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,intersection,AI AND Bugs AND Billing,5,189
+https://one-by.one/blog/tiimo-review/#app-store,US,2025-12-28,2026-12-11,one_and_two_star_reviews,union,AI OR Bugs OR Billing,139,189
