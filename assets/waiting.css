@@ -58,3 +58,12 @@
   #calculator .band { print-color-adjust:exact }
   #calculator .panes { grid-template-columns:1fr 1fr }
 }
+
+html:lang(ja) body {word-break:normal;line-break:strict}
+html:lang(ja) .doc h1 {font-size:clamp(26px,6vw,44px);line-height:1.35}
+html:lang(ja) #times dd {white-space:nowrap}
+html:lang(ja) #calculator .durations label {white-space:nowrap}
+@media print {
+  #obo-consent {display:none!important}
+  #calculator input[type=number] {appearance:textfield}
+}

@@ -53,6 +53,8 @@ No sale of data, advertising use or cross-app tracking. Optional calendar sharin
 - [Terms of Use](https://one-by.one/terms/): Accounts, subscriptions, trial eligibility and cancellation.
 
 ## Blog
+- [出発時間の逆算ツール　何時まで作業できる？](https://one-by.one/ja/blog/how-to-stop-waiting-mode/) (ja): 待ち合わせの時刻から支度、移動、余裕の時間を引いて、何時に作業をやめて家を出ればいいかを計算。翌日の予定やオンライン会議にも使える無料の時間逆算ツールです。
+- [루티너리 vs 마이루틴, 아침저녁 루틴을 무료로 쓸 수 있을까?](https://one-by.one/ko/blog/routinery-vs-myroutine/) (ko): 루티너리와 마이루틴의 무료 한도를 비교해 보세요. 아침·점심·저녁에 체크할 습관 수를 넣으면 무료로 쓸 수 있는 앱을 알려 드려요. 한국 앱스토어 구독 가격도 정리했어요.
 - [O Tiimo é pago? O que dá para usar de graça no Brasil](https://one-by.one/pt-br/blog/tiimo-gratis-brasil/) (pt-BR): Veja o que é grátis no Tiimo, quando começa a cobrança e como comparar os planos mensal e anual em reais antes de assinar no Brasil.
 - [タスクはどこまで細かく分ける？記入例つき無料ワークシート](https://one-by.one/ja/blog/task-breakdown-worksheet/) (ja): タスクの細分化はどこまで必要？ レポート、メール返信、洗濯物の例を編集しながら、今日のゴールと最初の一歩を決められます。印刷用の無料A4シートと記入例つき。
 - [클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법](https://one-by.one/ko/blog/claude-iphone-calendar/) (ko): 아이폰에서 클로드에 말해 애플 캘린더에 회의를 등록하고 미리 알림에 준비할 일을 추가해 보세요. 복사할 문구 두 개와 접근 권한, 빠진 항목 확인 방법을 정리했어요.
