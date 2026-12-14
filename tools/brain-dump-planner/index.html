@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Brain Dump Planner for ChatGPT and Claude · one-by.one</title>
+<meta name="description" content="Turn messy notes into a prompt for ChatGPT or Claude. Change the time or a missing detail in a worked example to see which task to start first.">
+<link rel="canonical" href="https://one-by.one/tools/brain-dump-planner/">
+<link rel="alternate" hreflang="en" href="https://one-by.one/tools/brain-dump-planner/">
+<link rel="alternate" hreflang="ko" href="https://one-by.one/ko/tools/brain-dump-planner/">
+<link rel="alternate" hreflang="x-default" href="https://one-by.one/tools/brain-dump-planner/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/brain-dump.css?v=7632af7e8a">
+<script defer src="/assets/brain-dump.js?v=956c4abca6"></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="one-by.one">
+<meta property="og:title" content="Free Brain Dump Planner for ChatGPT and Claude · one-by.one">
+<meta property="og:url" content="https://one-by.one/tools/brain-dump-planner/">
+<meta property="og:description" content="Turn messy notes into a prompt for ChatGPT or Claude. Change the time or a missing detail in a worked example to see which task to start first.">
+<meta property="og:image" content="https://one-by.one/assets/blog/ai-daily-planner/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Brain Dump Planner for ChatGPT and Claude · one-by.one">
+<meta name="twitter:description" content="Turn messy notes into a prompt for ChatGPT or Claude. Change the time or a missing detail in a worked example to see which task to start first.">
+<meta name="twitter:image" content="https://one-by.one/assets/blog/ai-daily-planner/og.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Brain Dump Planner for ChatGPT and Claude",
+  "url": "https://one-by.one/tools/brain-dump-planner/",
+  "inLanguage": "en",
+  "description": "Turn messy notes into a prompt for ChatGPT or Claude. Change the time or a missing detail in a worked example to see which task to start first.",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "JavaScript enabled",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "one-by.one",
+    "url": "https://one-by.one/"
+  }
+}
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="/"><img src="/assets/icon.svg" width="26" height="26" alt=""><strong>one-by.one</strong></a>
+  <a id="lang" href="/ko/tools/brain-dump-planner/" lang="ko">한국어</a>
+</header>
+<main>
+<h1 id="heading">I wrote everything down. What do I do first?</h1>
+<p class="intro" id="intro">Mark two things in your notes. When do you have to stop? What depends on someone else? Change the time and the reply below to see how the first action changes.</p>
+<div class="grid">
+<section class="block">
+<h2 class="label" id="example">A note you might write</h2><blockquote id="memo">“Need 5 min to open the brief and check my mic, then join 3 min early. Want to send the quote first. Need shipping cost, 1 min to ask, 7 min to finish once I have it. Expenses take 15 min. Both due this afternoon.”</blockquote>
+<div data-enhance hidden>
+<h2 class="label" id="when">Time until the morning call</h2><div class="row" role="group" aria-labelledby="when"><button data-min="30" aria-pressed="false">30 min</button><button data-min="15" aria-pressed="true">15 min</button><button data-min="8" aria-pressed="false">8 min</button></div>
+<h2 class="label" id="arrived">Do you know the shipping cost?</h2><div class="row" role="group" aria-labelledby="arrived"><button id="yes" aria-pressed="false">Yes</button><button id="no" aria-pressed="true">Need to ask</button></div>
+</div>
+<noscript>This example assumes 15 minutes until the call and an unknown shipping cost.</noscript>
+</section>
+<section class="block" id="result" aria-live="polite" aria-atomic="true">
+<p class="tag" id="now">Start here</p><h2 id="first">Ask for the shipping cost</h2><ol id="steps"><li><span>Ask for the shipping cost</span><b>1 min</b></li><li><span>Spare time</span><b>6 min</b></li><li><span>Open the brief and test the mic</span><b>5 min</b></li><li><span>Get on the call early</span><b>3 min</b></li></ol><p id="later">After the call · Send the quote once the cost is known / File expenses</p>
+</section></div>
+<p id="why">Once you ask for the shipping cost, your part is done for now. Leave the quote open so you can finish it when the answer comes in.</p>
+<h2 id="try">Try your own note in ChatGPT or Claude</h2>
+<div data-enhance hidden><label for="input" id="hint">Include the time before your next commitment. Only your note goes into the prompt below, separate from the example.</label>
+<textarea id="input" autocorrect="off" autocomplete="off" spellcheck="false" dir="auto" placeholder="Example: Meeting in 20 min. Draft waiting on approval. Send two questions before the meeting."></textarea>
+<small id="privacy">This page does not save or send your text. Copy the prompt and paste it into your chat.</small></div>
+<details id="preview"><summary id="view">Preview prompt</summary><pre id="out" dir="auto" tabindex="0">Pick one action I can take now from my note. Reserve time for fixed commitments and prep. For anything that depends on a reply, separate what I can do now from what has to wait. Tell me what to defer if time runs out. If a missing deadline or duration would change your choice, ask one question first. Suggest a plan without changing my calendar.
+
+[Paste your note here]</pre></details>
+<div class="line" data-enhance hidden><button id="copy">Copy prompt</button><span id="status" role="status"></span></div>
+<div class="note"><p id="decision">A chat is enough to choose your next step. If you keep reopening the chat to find it, connect ChatGPT or Claude to one-by.one. Save the plan to the iPhone app and work through it one card at a time. The app requires a subscription.</p><a id="link" href="/one-task-at-a-time-app/#one-at-a-time">Try the one-card example →</a></div>
+<nav class="related note"><a href="/blog/ai-daily-planner/#natural-language">Compare AI planners</a><a href="/blog/chatgpt-daily-planner-prompt/#replan">Replan a late day</a><a href="/connect/">Connect your assistant</a></nav>
+</main>
+</body>
+</html>

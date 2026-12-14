@@ -27,7 +27,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="왼쪽 말풍선 안의 가로 줄 목록이 위에서 아래로 갈수록 흐려지고, 오른쪽에는 라임색 카드 한 장이 점선으로 이어져 홀로 놓여 있어요.">
     <meta property="article:published_time" content="2026-10-30">
-    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-15">
     <meta property="article:author" content="https://one-by.one/about/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="클로드 일정관리 하는법: 프롬프트와 한계 · one-by.one">
@@ -45,7 +45,7 @@
       "description": "클로드 일정관리에 바로 쓰는 프롬프트 두 개를 복사해 보세요. 아침에 하루를 짜고, 회의가 40분 길어졌을 때 남은 일을 다시 배치하는 예시와 아이폰 연결 방법을 담았어요.",
       "inLanguage": "ko",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-15",
       "image": "https://one-by.one/assets/blog/claude-schedule/og.jpg",
       "mainEntityOfPage": "https://one-by.one/ko/blog/claude-schedule/",
       "url": "https://one-by.one/ko/blog/claude-schedule/",
@@ -113,10 +113,12 @@
         <nav class="crumbs" aria-label="현재 위치"><a href="/ko/blog/">블로그</a></nav>
         <article class="prose">
         <h1>클로드 일정관리 하는법: 프롬프트와 한계까지</h1>
-        <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-12-14">2026년 12월 14일</time> 업데이트 · 3분 읽기</p>
+        <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-12-15">2026년 12월 15일</time> 업데이트 · 3분 읽기</p>
         <p class="lede">클로드에 고정 일정과 할 일마다 걸리는 시간을 알려 주세요. 계획이 밀리면 같은 대화에서 남은 일만 다시 정리할 수 있어요.</p>
 
         <figure class="post-hero"><img src="/assets/blog/claude-schedule/hero-ko-schedule.webp" alt="왼쪽 말풍선 안의 가로 줄 목록이 위에서 아래로 갈수록 흐려지고, 오른쪽에는 라임색 카드 한 장이 점선으로 이어져 홀로 놓여 있어요." width="1200" height="675" loading="eager" fetchpriority="high"></figure>
+
+        <p>일단 메모장에 다 적어 놨는데 순서를 못 정하겠다면 <a href="/ko/tools/brain-dump-planner/">내 메모로 첫 행동을 고르는 프롬프트</a>를 만들어 보세요. 통화까지 15분이 남아도, 견적서에 넣을 배송비를 모르면 먼저 할 일은 금액을 묻는 거예요.</p>
 
         <h2 id="how-to">아침에 하루 계획을 짜는 법</h2>
         <p>대괄호 안을 내 일정에 맞게 바꿔 클로드나 챗GPT에 붙여 넣으세요. 캘린더 연결은 필요 없어요.</p>
@@ -169,8 +171,12 @@
         <figure class="phone"><img src="/assets/blog/claude-schedule/app-wait-returns.webp" alt="'Nothing to plan. Nothing to remember.' 제목 아래 one-by.one 화면이에요. 'Make sauce' 카드에 9:52 타이머가 돌고, 위에는 'Add pasta comes back in 4 min.' 알림이 떠 있어요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>소스를 만드는 동안에도 면을 삶는 타이머가 돌아가요.</figcaption></figure>
         <p>홈 화면이나 잠금 화면 위젯에서 앱을 열지 않고도 일을 시작하거나 끝낼 수 있어요.</p>
         <figure class="phone"><img src="/assets/blog/claude-schedule/app-widget.webp" alt="'Resume from your Home Screen.' 제목 아래 one-by.one 홈 화면 위젯이에요. 'Dinner' 카드와 1:23 타이머, 라임색 Resume 버튼이 보여요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>홈 화면에서 바로 지금 카드를 이어 가요.</figcaption></figure>
-        <h2 id="pick">클로드 대화만으로 충분할 때</h2>
-        <p>계획표만 필요하면 위 프롬프트로 충분해요. 하루 전체를 보거나 팀원과 공유하려면 캘린더가 더 편해요.</p>
+        <h2 id="pick">아이폰에서 다음 일을 보려면 어디에 저장할까요?</h2>
+        <ul>
+          <li><strong>한 번 훑어보면 충분하다면</strong> 클로드가 정리한 순서를 메모에 복사해 두세요.</li>
+          <li><strong>회의 시각이나 준비물을 잊기 쉽다면</strong> <a href="/ko/blog/claude-iphone-calendar/">회의는 캘린더에, 준비물은 미리 알림에 넣어 보세요.</a></li>
+          <li><strong>일을 끝낼 때마다 대화에서 다음 순서를 찾는 게 번거롭다면</strong> <a href="#phone">one-by.one에 계획을 저장</a>해 보세요. 완료를 누르면 다음 카드가 나와요. 앱 구독이 필요해요.</li>
+        </ul>
 
         <aside class="end" aria-labelledby="end-title">
           <h2 id="end-title">오늘 남은 일정으로 시작해 보세요</h2>
