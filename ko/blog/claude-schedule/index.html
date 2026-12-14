@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin="anonymous">
     <title>클로드 일정관리 하는법: 프롬프트와 한계 · one-by.one</title>
-    <meta name="description" content="클로드와 챗GPT에 일정·할 일·습관을 알려 하루를 계획해요. 복사할 프롬프트와 아이폰에서 한 장씩 실행하는 one-by.one의 기능·비용을 비교해요.">
+    <meta name="description" content="클로드 일정관리에 바로 쓰는 프롬프트 두 개를 복사해 보세요. 아침에 하루를 짜고, 회의가 40분 길어졌을 때 남은 일을 다시 배치하는 예시와 아이폰 연결 방법을 담았어요.">
     <link rel="canonical" href="https://one-by.one/ko/blog/claude-schedule/">
     <meta name="theme-color" content="#ffffff">
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -19,7 +19,7 @@
     <meta property="og:site_name" content="one-by.one">
     <meta property="og:locale" content="ko_KR">
     <meta property="og:title" content="클로드 일정관리 하는법: 프롬프트와 한계 · one-by.one">
-    <meta property="og:description" content="클로드와 챗GPT에 일정·할 일·습관을 알려 하루를 계획해요. 복사할 프롬프트와 아이폰에서 한 장씩 실행하는 one-by.one의 기능·비용을 비교해요.">
+    <meta property="og:description" content="클로드 일정관리에 바로 쓰는 프롬프트 두 개를 복사해 보세요. 아침에 하루를 짜고, 회의가 40분 길어졌을 때 남은 일을 다시 배치하는 예시와 아이폰 연결 방법을 담았어요.">
     <meta property="og:url" content="https://one-by.one/ko/blog/claude-schedule/">
     <meta property="og:image" content="https://one-by.one/assets/blog/claude-schedule/og.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -27,11 +27,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="왼쪽 말풍선 안의 가로 줄 목록이 위에서 아래로 갈수록 흐려지고, 오른쪽에는 라임색 카드 한 장이 점선으로 이어져 홀로 놓여 있어요.">
     <meta property="article:published_time" content="2026-10-30">
-    <meta property="article:modified_time" content="2026-11-02">
+    <meta property="article:modified_time" content="2026-12-14">
     <meta property="article:author" content="https://one-by.one/about/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="클로드 일정관리 하는법: 프롬프트와 한계 · one-by.one">
-    <meta name="twitter:description" content="클로드와 챗GPT에 일정·할 일·습관을 알려 하루를 계획해요. 복사할 프롬프트와 아이폰에서 한 장씩 실행하는 one-by.one의 기능·비용을 비교해요.">
+    <meta name="twitter:description" content="클로드 일정관리에 바로 쓰는 프롬프트 두 개를 복사해 보세요. 아침에 하루를 짜고, 회의가 40분 길어졌을 때 남은 일을 다시 배치하는 예시와 아이폰 연결 방법을 담았어요.">
     <meta name="twitter:image" content="https://one-by.one/assets/blog/claude-schedule/og.jpg">
     <meta name="twitter:image:alt" content="왼쪽 말풍선 안의 가로 줄 목록이 위에서 아래로 갈수록 흐려지고, 오른쪽에는 라임색 카드 한 장이 점선으로 이어져 홀로 놓여 있어요.">
     <script type="application/ld+json">
@@ -42,10 +42,10 @@
       "@type": "BlogPosting",
       "@id": "https://one-by.one/ko/blog/claude-schedule/#article",
       "headline": "클로드 일정관리 하는법: 프롬프트와 한계까지",
-      "description": "클로드와 챗GPT에 일정·할 일·습관을 알려 하루를 계획해요. 복사할 프롬프트와 아이폰에서 한 장씩 실행하는 one-by.one의 기능·비용을 비교해요.",
+      "description": "클로드 일정관리에 바로 쓰는 프롬프트 두 개를 복사해 보세요. 아침에 하루를 짜고, 회의가 40분 길어졌을 때 남은 일을 다시 배치하는 예시와 아이폰 연결 방법을 담았어요.",
       "inLanguage": "ko",
       "datePublished": "2026-10-30",
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-14",
       "image": "https://one-by.one/assets/blog/claude-schedule/og.jpg",
       "mainEntityOfPage": "https://one-by.one/ko/blog/claude-schedule/",
       "url": "https://one-by.one/ko/blog/claude-schedule/",
@@ -113,59 +113,67 @@
         <nav class="crumbs" aria-label="현재 위치"><a href="/ko/blog/">블로그</a></nav>
         <article class="prose">
         <h1>클로드 일정관리 하는법: 프롬프트와 한계까지</h1>
-        <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-11-02">2026년 11월 2일</time> 업데이트 · 3분 읽기</p>
-        <p class="lede">고정 일정과 할 일, 습관을 알려 주면 클로드나 챗GPT가 빈 시간에 맞춰 하루를 짜 줘요. 계획을 받은 뒤에는 다음 할 일을 고르고, 끝낸 일을 표시하는 과정도 챙겨야 해요.</p>
+        <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-12-14">2026년 12월 14일</time> 업데이트 · 3분 읽기</p>
+        <p class="lede">클로드에 고정 일정과 할 일마다 걸리는 시간을 알려 주세요. 계획이 밀리면 같은 대화에서 남은 일만 다시 정리할 수 있어요.</p>
+
         <figure class="post-hero"><img src="/assets/blog/claude-schedule/hero-ko-schedule.webp" alt="왼쪽 말풍선 안의 가로 줄 목록이 위에서 아래로 갈수록 흐려지고, 오른쪽에는 라임색 카드 한 장이 점선으로 이어져 홀로 놓여 있어요." width="1200" height="675" loading="eager" fetchpriority="high"></figure>
 
-        <h2 id="how-people">사람들은 클로드로 이렇게 일정관리해요</h2>
-        <p>레딧에는 할 일을 쏟아 넣으면 순서를 매기고, 시간을 정한 일 하나만 보여 주는 클로드 프로젝트를 만든 사람이 있어요. 못 끝낸 일은 내일로 넘겨 주고요. 그런데 만든 사람도 한계를 적었어요. &ldquo;It puts a list in order, it doesn&rsquo;t make it smaller.&rdquo; 순서는 매겨 줘도 목록이 줄지는 않는다는 얘기예요(<a href="https://www.reddit.com/r/ClaudeAI/comments/1wwb8vw/made_a_claude_project_to_help_me_with_my_daily/">2026년 10월</a>).</p>
-        <p>챗GPT로는 아침에 컨디션을 말하고, 할 일마다 걸리는 시간을 받고, 캘린더를 캡처해 보여 주는 사람이 많아요(<a href="https://www.reddit.com/r/ChatGPT/comments/1i3nmkb/chatgpt_is_incredible_for_adhd_executing/">2025년 1월</a>).</p>
-        <figure><img src="/assets/blog/claude-schedule/body-ordered-not-smaller.webp" alt="왼쪽에는 회색 블록 여덟 개가 어지럽게 쌓여 있고, 화살표 오른쪽에는 같은 블록 여덟 개가 같은 높이로 가지런히 쌓여 있어요. 맨 위 하나만 라임색이에요." width="1200" height="675" loading="lazy" decoding="async"></figure>
+        <h2 id="how-to">아침에 하루 계획을 짜는 법</h2>
+        <p>대괄호 안을 내 일정에 맞게 바꿔 클로드나 챗GPT에 붙여 넣으세요. 캘린더 연결은 필요 없어요.</p>
+        <div class="copy-block"><div class="prompt-bar"><span>하루 계획 프롬프트</span><button class="copy" type="button" data-copy="day-prompt" aria-label="하루 계획 프롬프트 복사" hidden>복사</button></div><pre class="wrap" tabindex="0" aria-label="하루 계획 프롬프트"><code id="day-prompt">오늘 [오전 10시]부터 [오후 6시]까지 일정을 짜 줘.
+고정 일정은 [오전 10~11시 회의, 12~13시 점심]이야.
+할 일은 [14시 마감 보고서 50분, 메일 답장 20분]이야.
+시간이 남으면 [산책 20분]도 넣어 줘.
 
-        <h2 id="how-to">클로드·챗GPT 일정관리 하는법 3단계</h2>
-        <ol>
-          <li><strong>프로젝트 만들기.</strong> 기상 시간, 출근 시간, 지키고 싶은 습관을 지침에 적어 두면 매일 설명할 필요가 없어요. 챗GPT도 프로젝트에 같은 내용을 적으면 돼요.</li>
-          <li><strong>캘린더 보여 주기.</strong> 일정 화면을 캡처해 붙여 넣거나, 고정 일정의 시간과 제목을 적어요.</li>
-          <li><strong>아침마다 프롬프트 붙여 넣기.</strong> 대괄호만 내 상황으로 바꿔 두세요.</li>
-        </ol>
-        <div class="copy-block"><div class="prompt-bar"><span>하루 계획 프롬프트</span><button class="copy" type="button" data-copy="day-prompt" aria-label="하루 계획 프롬프트 복사" hidden>복사</button></div><pre class="wrap" tabindex="0" aria-label="하루 계획 프롬프트"><code id="day-prompt">오늘 하루를 짜 줘.
-- 고정 일정: 캘린더에서 확인해 줘. 안 보이면 [시간, 일정]이야.
-- 할 일: [할 일, 걸리는 시간]
-- 습관: [걷기 20분, 책 10쪽]
-습관은 일정 사이 빈 시간에 넣고, 이동·준비 시간도 넣어 줘.
-빨래처럼 기다리는 일엔 그동안 할 일을 붙여 줘.
-한 줄에 한 단계씩, 시작 시각과 걸리는 분으로 줘.</code></pre><span role="status" aria-live="polite"></span></div>
-        <p>하루가 틀어지면 &ldquo;회의가 40분 길어졌어. 남은 하루 다시 짜 줘&rdquo;처럼 바뀐 것만 말하면 돼요.</p>
+고정 일정은 그대로 두고 마감이 있는 일부터 배치해 줘.
+준비와 이동에 걸리는 시간도 포함해 줘.
+시간이 모자라면 무리하게 끼워 넣지 말고 미룰 일을 알려 줘.
+시작 시각, 끝나는 시각, 할 일을 한 줄씩 적어 줘.</code></pre><span role="status" aria-live="polite"></span></div>
+        <p>보고서 마감이 오후 2시라면 파일을 확인하고 보낼 시간까지 남겨 두세요.</p>
 
-        <h2 id="limit">대화창만으로는 부족한 점</h2>
-        <p>9시엔 계획이 맞아요. 11시면 벌써 밀려 있고, 계획은 대화 저 위에 있어요.</p>
-        <p>대화로 받은 계획에서 다음 할 일을 고르고, 끝낸 일을 표시하는 과정은 별도로 챙겨야 해요.</p>
-        <p>캘린더나 할 일 앱에 옮겨 적으면 조금 나아요. 그래도 목록이 하나 더 생길 뿐, 지금 뭘 할지는 여전히 내가 골라야 해요.</p>
+        <h2 id="replan">오전 회의가 40분 길어졌다면</h2>
+        <p>점심까지 20분 남았는데 보고서는 50분이 걸려요. 같은 대화에 이렇게 물어보세요.</p>
+        <div class="copy-block"><div class="prompt-bar"><span>남은 일정 다시 짜기</span><button class="copy" type="button" data-copy="replan-prompt" aria-label="남은 일정 다시 짜기 복사" hidden>복사</button></div><pre class="wrap" tabindex="0" aria-label="남은 일정 다시 짜기"><code id="replan-prompt">회의가 40분 길어져서 지금 11시 40분이야.
+12시부터 13시까지는 점심이야.
+메일 답장은 20분, 보고서는 50분 걸려.
+보고서 마감은 14시야.
+
+점심은 그대로 두고 14시까지 다시 짜 줘.
+먼저 할 일과 마감 전 여유 시간도 알려 줘.</code></pre><span role="status" aria-live="polite"></span></div>
+        <p><strong>메일부터 보내면</strong> 점심 후에 보고서를 쓰고도 마감까지 10분이 남아요.</p>
+        <table style="display:table">
+          <caption>회의가 늦게 끝난 날의 예시 일정</caption>
+          <thead><tr><th scope="col">시간</th><th scope="col">할 일</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">11:40–12:00</th><td>메일 답장</td></tr>
+            <tr><th scope="row">12:00–13:00</th><td>점심</td></tr>
+            <tr><th scope="row">13:00–13:50</th><td>보고서 마무리</td></tr>
+            <tr><th scope="row">13:50–14:00</th><td>파일 확인 후 전송</td></tr>
+          </tbody>
+        </table>
+        <p>보고서에 70분이 걸린다면요? &ldquo;메일은 오후 2시 이후로 미루고 점심 전 20분에 보고서에서 먼저 할 일을 골라 줘&rdquo;라고 해 보세요.</p>
         <figure><img src="/assets/blog/chatgpt-daily-planner-prompt/body-plan-drift.webp" alt="왼쪽에는 해 아래 세 항목이 체크된 깔끔한 목록이, 오른쪽에는 11시 가까운 시계 옆에 기울어진 목록이 있어요. 오른쪽 목록엔 커피 자국이 묻고 줄이 종이 밖으로 흘러 나가요." width="1200" height="675" loading="lazy" decoding="async"></figure>
 
-        <h2 id="phone">one-by.one은 폰 쪽을 맡아요</h2>
-        <p>one-by.one은 클로드나 챗GPT처럼 커스텀 커넥터(MCP)를 지원하는 내 AI가 짠 하루를 카드로 받아, 아이폰에서 한 장씩 보여 주는 앱이에요. 앱이 AI 모델을 직접 부르지는 않아요. 연결은 <a href="/ko/connect/">AI 연결 페이지</a>에서 해요.</p>
-        <ul>
-          <li><strong>한 번에 카드 한 장.</strong> 시작·완료·나중에 버튼을 누르고, 잘못 눌렀으면 되돌릴 수 있어요.</li>
-          <li><strong>기다림은 계속 세요.</strong> 빨래 45분이 도는 동안 다음 카드를 하고, 끝나면 널기 카드가 돌아와요.</li>
-          <li><strong>밀렸을 땐 Catch-up.</strong> 최근 카드를 한 번에 완료로 표시하고, 나머지는 AI에게 다시 짜 달라고 하면 돼요.</li>
-        </ul>
-        <figure class="phone"><img src="/assets/blog/claude-schedule/app-wait-returns.webp" alt="'Nothing to plan. Nothing to remember.' 제목 아래 one-by.one 화면이에요. 'Make sauce' 카드에 9:52 타이머가 돌고, 위에는 'Add pasta comes back in 4 min.' 알림이 떠 있어요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>기다리던 일은 시간이 되면 카드로 돌아와요.</figcaption></figure>
-        <p>위젯은 홈 화면(작은·중간 크기)과 잠금 화면에 있어요. 앱을 열지 않고 지금 카드를 시작하거나 끝낼 수 있고, 홈 화면 위젯에선 나중에로 미룰 수도 있어요. 작은 위젯은 StandBy에서도 보여요.</p>
-        <figure class="phone"><img src="/assets/blog/claude-schedule/app-widget.webp" alt="'Resume from your Home Screen.' 제목 아래 one-by.one 홈 화면 위젯이에요. 'Dinner' 카드와 1:23 타이머, 라임색 Resume 버튼이 보여요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>홈 화면에서 바로 지금 카드를 이어 가요.</figcaption></figure>
-        <p>대신 한국 App Store 기준 연 17,000원이에요(대상 신규 구독자는 7일 무료 체험). 내 AI가 있어야 하고, 아이폰 전용이에요. 시각적인 타임라인, 주간 보기, 팀 기능은 없어요. 앱은 <a href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-ko&amp;mt=8">App Store</a>에서 받을 수 있어요.</p>
+        <h2 id="limit">대화창에 둔 계획은 언제 불편할까요?</h2>
+        <p>점심을 먹고 왔더니 아침에 받은 계획이 대화 저 위로 밀려 있어요.</p>
+        <p id="how-people"><a href="https://www.reddit.com/r/ClaudeAI/comments/1wwb8vw/made_a_claude_project_to_help_me_with_my_daily/">한 클로드 사용자</a>처럼 한 번에 한 가지 일만 보고 싶다면 이렇게 말해 보세요. &ldquo;지금 할 일 하나만 보여 줘. 끝냈다고 하면 다음 일을 알려 줘.&rdquo;</p>
+        <figure><img src="/assets/blog/claude-schedule/body-ordered-not-smaller.webp" alt="왼쪽에는 회색 블록 여덟 개가 어지럽게 쌓여 있고, 화살표 오른쪽에는 같은 블록 여덟 개가 같은 높이로 가지런히 쌓여 있어요. 맨 위 하나만 라임색이에요." width="1200" height="675" loading="lazy" decoding="async"></figure>
 
-        <h2 id="pick">클로드·챗GPT와 one-by.one 중 고르기</h2>
-        <ul>
-          <li>대화로 하루 계획만 받고 싶다면 클로드·챗GPT를 고르세요.</li>
-          <li>아이폰에서 다음 카드와 기다림 타이머까지 실행하고 싶다면 one-by.one을 고르세요.</li>
-        </ul>
+        <h2 id="phone">클로드가 짠 일정을 아이폰에서 한 장씩 보려면</h2>
+        <p><a href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-ko&amp;mt=8">아이폰에 one-by.one을 설치</a>하고 <a href="/ko/connect/#claude-app">클로드에 연결</a>하세요. 앱과 같은 계정으로 로그인하세요.</p>
+        <p>클로드에 &ldquo;방금 짠 일정을 one-by.one에 넣어 줘&rdquo;라고 해 보세요. 메일을 보냈다면 아이폰에서 <strong>완료</strong>를 눌러 다음 카드를 확인하세요.</p>
+        <p>파스타를 삶는 동안엔 소스를 만들 수 있어요. 면을 건질 시간이 되면 카드가 다시 나타나요.</p>
+
+        <figure class="phone"><img src="/assets/blog/claude-schedule/app-wait-returns.webp" alt="'Nothing to plan. Nothing to remember.' 제목 아래 one-by.one 화면이에요. 'Make sauce' 카드에 9:52 타이머가 돌고, 위에는 'Add pasta comes back in 4 min.' 알림이 떠 있어요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>소스를 만드는 동안에도 면을 삶는 타이머가 돌아가요.</figcaption></figure>
+        <p>홈 화면이나 잠금 화면 위젯에서 앱을 열지 않고도 일을 시작하거나 끝낼 수 있어요.</p>
+        <figure class="phone"><img src="/assets/blog/claude-schedule/app-widget.webp" alt="'Resume from your Home Screen.' 제목 아래 one-by.one 홈 화면 위젯이에요. 'Dinner' 카드와 1:23 타이머, 라임색 Resume 버튼이 보여요." width="506" height="1100" loading="lazy" decoding="async"><figcaption>홈 화면에서 바로 지금 카드를 이어 가요.</figcaption></figure>
+        <h2 id="pick">클로드 대화만으로 충분할 때</h2>
+        <p>계획표만 필요하면 위 프롬프트로 충분해요. 하루 전체를 보거나 팀원과 공유하려면 캘린더가 더 편해요.</p>
 
         <aside class="end" aria-labelledby="end-title">
-          <h2 id="end-title">클로드가 짠 하루를 한 장씩 실행해 보세요</h2>
-          <p>AI 연결 페이지에 클로드 연결 순서와 AI에게 그대로 붙여 넣을 지시문이 있어요. 앱은 App Store에 나와 있어요.</p>
-          <p class="cta-row"><a class="btn" href="/ko/connect/">AI 연결 페이지 열기</a><a class="btn soft" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-ko&amp;mt=8">App Store에서 받기</a></p>
-          <p class="small">one-by.one은 App Store에서 받을 수 있어요.</p>
+          <h2 id="end-title">오늘 남은 일정으로 시작해 보세요</h2>
+          <p class="cta-row"><a class="btn" href="/ko/connect/#claude-app">클로드 연결 방법 보기</a><a class="btn soft" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-ko&amp;mt=8">App Store에서 받기</a></p>
+          <p class="small">AI 연결에는 구독이 필요해요. 첫 구독자 200명에게는 한국 App Store 기준 연 17,000원의 출시가가 적용돼요. 대상 신규 구독자는 7일간 무료로 체험할 수 있어요.</p>
         </aside>
       </article>
         <section class="more" aria-labelledby="more-title">
