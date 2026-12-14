@@ -67,3 +67,4 @@ html:lang(ja) #calculator .durations label {white-space:nowrap}
   #obo-consent {display:none!important}
   #calculator input[type=number] {appearance:textfield}
 }
+html:lang(ja) #calculator button {line-height:1.45}

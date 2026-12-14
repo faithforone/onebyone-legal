@@ -70,7 +70,7 @@
       free > 0 ? duration(free) + " available" :
       free === 0 ? "Time to get ready" : duration(-free) + " short";
     get("message").textContent = ja ?
-      (free > 0 ? clock(stop) + " にアラームを設定しましょう。" :
+      (free > 0 ? clock(stop) + "にアラームを設定しましょう。" :
         free === 0 ? "今から支度を始めましょう。" :
         end - start >= prep + travel ? "今から始めると、余裕が少し減ります。" :
         "余裕をなくしても間に合いません。相手に連絡しましょう。") :
@@ -91,7 +91,7 @@
     get("suggest").textContent = ideas[choice][free < 3 ? 0 : free < 10 ? 1 : 2];
     get("finish").textContent = ideas[choice][3];
     copyText = [
-      ja ? clock(start) + " 時点で支度まで " + get("room").textContent : get("room").textContent + " from " + clock(start),
+      ja ? clock(start) + "時点で支度まで " + get("room").textContent : get("room").textContent + " from " + clock(start),
       (ja ? "支度開始　" : "Get ready · ") + clock(stop),
       travel && (ja ? "出発　" : "Leave · ") + clock(leave),
       get("arrival-label").textContent + " · " + clock(arrive),
