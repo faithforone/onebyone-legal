@@ -1,0 +1,56 @@
+.prose .downloads { display:flex; margin:22px 0 0; gap:10px; flex-wrap:wrap }
+#worksheet { margin:30px 0; word-break:normal }
+#worksheet h2 { margin:0 0 14px; font-size:clamp(24px,5vw,30px) }
+#worksheet .modes,#worksheet .tools { display:flex; flex-wrap:wrap; gap:8px; align-items:center }
+#worksheet button { font:600 14px/1.3 system-ui,sans-serif; color:var(--ink); padding:10px 14px; min-height:44px; border-radius:12px; border:1px solid #d5d7da; background:white; cursor:pointer }
+#worksheet .modes button { border-radius:24px }
+#worksheet button:hover { background:#f0f4e4 }
+#worksheet button[aria-pressed=true],#worksheet #print-plan { background:var(--ink); border-color:var(--ink); color:white }
+#worksheet button:disabled { cursor:default; opacity:.55 }
+#worksheet button:focus-visible,#worksheet input:focus-visible { outline:3px solid #44671b; outline-offset:3px }
+#worksheet small,#worksheet #draft-info,#worksheet #notice { font-size:14px; color:var(--muted); line-height:1.45; margin:12px 0; display:block }
+#worksheet #notice:empty { display:none }
+#worksheet .paper { border-radius:22px; border:1px solid #dfe1e3; overflow:hidden; background:#f6f7f8 }
+#worksheet .heading { display:flex; gap:8px; align-items:center; justify-content:space-between; background:#1c1d20; color:white; padding:17px 22px; font-size:16px; font-weight:650 }
+#progress { color:var(--lime); font-size:14px; font-variant-numeric:tabular-nums }
+#worksheet .field { padding:12px 22px 0; min-width:0; flex:1 }
+#worksheet label { color:#515660; font-size:14px; display:block; font-weight:600; margin-bottom:4px }
+#worksheet textarea { display:block; width:100%; overflow-y:hidden; overflow-wrap:anywhere; resize:none; padding:8px 10px; border:1px solid #d9dcdf; border-radius:9px; background:white; color:var(--ink); font:400 16px/1.45 system-ui,sans-serif; min-height:44px }
+#worksheet textarea:focus { outline:2px solid #64862a; outline-offset:1px }
+#worksheet #task { font-size:19px; font-weight:650; letter-spacing:-.02em }
+#worksheet .steps { margin:18px 0 0; background:white; padding:3px 22px 14px }
+#worksheet .step { display:flex; align-items:flex-start; gap:12px }
+#worksheet .step .field { padding-inline:0 }
+#worksheet .step input { margin:47px 0 0; width:23px; height:23px; cursor:pointer; accent-color:var(--ink) }
+#worksheet .step input:checked + .field textarea:not(:focus) { color:#61666d; text-decoration:line-through }
+#worksheet .resume { padding-block:15px 20px; background:#edf8cd }
+#worksheet .resume label { color:#354809 }
+#worksheet .tools { margin-top:16px }
+#worksheet #clear-plan { margin-left:auto }
+#worksheet .print-only { display:none }
+@media(max-width:520px) {
+  #worksheet .heading,#worksheet .field,#worksheet .steps { padding-inline:14px }
+  #worksheet #clear-plan { margin-left:0 }
+  #worksheet .modes,#worksheet .tools { gap:6px }
+  #worksheet button { padding-inline:10px }
+  #worksheet .step { gap:10px }
+}
+.downloads .btn { display:inline-flex; justify-content:center; align-items:center; background:var(--ink); color:white; padding:12px 17px; border-radius:12px; font-size:15px; line-height:1.4; font-weight:650; text-decoration:none; border:1px solid var(--ink) }
+.downloads .soft { color:var(--ink); background:white; border-color:#c9cbd1 }
+.downloads .btn:hover { background:#46494d }
+.downloads .soft:hover { background:#f0f4e4 }
+@media(max-width:440px) {
+  .downloads .btn { flex:1 1 auto; padding-inline:9px; font-size:14px }
+}
+@media print {
+  @page { margin:14mm }
+  #worksheet:has(#editor[hidden]) { display:none }
+  .topbar,.footer,.crumbs,.more,.prose:has(#editor:not([hidden])) > :not(#worksheet),#worksheet h2,#editor > :not(#print-sheet),#obo-consent { display:none!important }
+  .doc,.doc-col,.shell { margin:0; padding:0; width:auto }
+  #print-sheet::before { content:"Task breakdown worksheet"; font-size:21pt; font-weight:700 }
+  #worksheet { margin:16px 0 }
+  #worksheet #print-sheet { display:block }
+  #print-sheet div { border:1px solid #a7a9ab; border-radius:9pt; font-size:11pt; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.4; padding:10pt 13pt; min-height:82pt; margin-top:10pt; break-inside:avoid }
+  #print-sheet strong { display:block; font-size:12pt; margin-bottom:6pt }
+  #print-sheet::after { content:"one-by.one   /   Task breakdown worksheet"; display:block; margin-top:14pt; font-size:10pt; color:#515660 }
+}
