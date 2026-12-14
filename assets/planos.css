@@ -1,0 +1,4 @@
+#cost:not([hidden]) {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:16px;padding:22px;background:#f3f4f5;border-radius:18px;margin:22px 0}
+#cost label {font-size:16px;font-weight:650}
+#cost input {display:block;width:100%;padding:12px;border-radius:9px;border:1px solid #b5b8be;margin-top:6px;font:inherit;background:white;color:var(--ink)}
+#cost output {grid-column:1/-1;padding:16px;border-radius:12px;background:#e2f6ae;line-height:1.45;font-weight:550}

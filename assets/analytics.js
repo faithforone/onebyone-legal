@@ -12,7 +12,7 @@
   const ASSETS = "https://us-assets.i.posthog.com";
   const CHOICE = "obo-analytics";
   const html = document.documentElement;
-  const lang = html.lang === "ko" ? "ko" : html.lang === "ja" ? "ja" : "en";
+  const lang = ["ko", "ja", "pt-BR"].includes(html.lang) ? html.lang : "en";
 
   let zone = "";
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (_) {}
@@ -103,6 +103,7 @@
   const words = {
     en: ["We use cookies to see how people use this site.", "Accept", "Decline", "Details"],
     ko: ["사이트를 어떻게 쓰는지 보려고 쿠키를 써요.", "허용", "거부", "자세히"],
+    "pt-BR": ["Usamos cookies para entender como você usa o site.", "Aceitar", "Recusar", "Detalhes"],
     ja: ["サイトの使われ方を知るためにクッキーを使います。", "許可", "拒否", "詳細"],
   }[lang];
 

@@ -54,3 +54,13 @@
   #print-sheet strong { display:block; font-size:12pt; margin-bottom:6pt }
   #print-sheet::after { content:"one-by.one   /   Task breakdown worksheet"; display:block; margin-top:14pt; font-size:10pt; color:#515660 }
 }
+
+html:lang(ja) body {word-break:normal;line-break:strict}
+html:lang(ja) .doc h1 {font-size:clamp(26px,6vw,44px);line-height:1.35}
+html:lang(ja) #worksheet .heading {flex-wrap:wrap}
+html:lang(ja) #worksheet .modes button {padding-inline:10px}
+@media print {
+  html:lang(ja) #print-sheet::before {content:"タスク分解シート"}
+  html:lang(ja) #print-sheet::after {content:"one-by.one/ja/blog/task-breakdown-worksheet/"}
+  html:lang(ja) .prose > .crumbs {display:none}
+}

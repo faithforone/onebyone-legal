@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="stylesheet" href="/assets/site.css?v=796e284f48">
+    <link rel="stylesheet" href="/assets/doc.css?v=a92dcc3e3f">
+    <script src="/assets/doc.js?v=5e7f9694db" defer></script>
+    <meta name="color-scheme" content="light">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin="anonymous">
+    <title>클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법 · one-by.one</title>
+    <meta name="description" content="아이폰에서 클로드에 말해 애플 캘린더에 회의를 등록하고 미리 알림에 준비할 일을 추가해 보세요. 복사할 문구 두 개와 접근 권한, 빠진 항목 확인 방법을 정리했어요.">
+    <link rel="canonical" href="https://one-by.one/ko/blog/claude-iphone-calendar/">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="one-by.one">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:title" content="클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법 · one-by.one">
+    <meta property="og:description" content="아이폰에서 클로드에 말해 애플 캘린더에 회의를 등록하고 미리 알림에 준비할 일을 추가해 보세요. 복사할 문구 두 개와 접근 권한, 빠진 항목 확인 방법을 정리했어요.">
+    <meta property="og:url" content="https://one-by.one/ko/blog/claude-iphone-calendar/">
+    <meta property="og:image" content="https://one-by.one/assets/blog/claude-iphone-calendar/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="오전 11시 미리 알림과 오후 3시 회의 일정을 나눠 적은 예시.">
+    <meta property="article:published_time" content="2026-12-14">
+    <meta property="article:modified_time" content="2026-12-14">
+    <meta property="article:author" content="https://one-by.one/about/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법 · one-by.one">
+    <meta name="twitter:description" content="아이폰에서 클로드에 말해 애플 캘린더에 회의를 등록하고 미리 알림에 준비할 일을 추가해 보세요. 복사할 문구 두 개와 접근 권한, 빠진 항목 확인 방법을 정리했어요.">
+    <meta name="twitter:image" content="https://one-by.one/assets/blog/claude-iphone-calendar/og.jpg">
+    <meta name="twitter:image:alt" content="오전 11시 미리 알림과 오후 3시 회의 일정을 나눠 적은 예시.">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://one-by.one/ko/blog/claude-iphone-calendar/#article",
+      "headline": "클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법",
+      "description": "아이폰에서 클로드에 말해 애플 캘린더에 회의를 등록하고 미리 알림에 준비할 일을 추가해 보세요. 복사할 문구 두 개와 접근 권한, 빠진 항목 확인 방법을 정리했어요.",
+      "inLanguage": "ko",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "image": "https://one-by.one/assets/blog/claude-iphone-calendar/og.jpg",
+      "mainEntityOfPage": "https://one-by.one/ko/blog/claude-iphone-calendar/",
+      "url": "https://one-by.one/ko/blog/claude-iphone-calendar/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://one-by.one/about/#sam",
+        "name": "Sam",
+        "url": "https://one-by.one/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://one-by.one/#organization",
+        "name": "one-by.one",
+        "url": "https://one-by.one/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://one-by.one/assets/pip-logo-512-rounded.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://one-by.one/ko/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://one-by.one/ko/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법",
+          "item": "https://one-by.one/ko/blog/claude-iphone-calendar/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <script src="/assets/analytics.js?v=77b5813f5b" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="wordmark" href="/ko/" aria-label="one by one"><img src="/assets/icon.svg" width="28" height="28" alt="">one-by.one</a>
+        <nav class="topnav" aria-label="메인 메뉴">
+          <a class="toplink" href="/ko/connect/">AI 연결</a>
+          <a class="toplink" href="/ko/blog/">블로그</a>
+          <a class="button button-small" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-ko&amp;mt=8">7일 무료 체험</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell doc">
+      <div class="doc-col">
+        <nav class="crumbs" aria-label="현재 위치"><a href="/ko/blog/">블로그</a></nav>
+        <article class="prose">
+        <h1>클로드로 아이폰 캘린더에 회의 넣고 미리 알림 설정하는 법</h1>
+        <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-12-14">2026년 12월 14일</time> · 3분 읽기</p>
+        <p class="lede">내일 오후 3시에 회의가 있어요. 그런데 정작 잊기 쉬운 건 오전 11시까지 시안 링크를 보내는 일이죠. 아이폰의 클로드 앱에서 회의는 캘린더에, 링크 보낼 일은 미리 알림에 넣어 보세요.</p>
+        <p>아이폰에서 Claude 앱을 열고 아래 문장의 날짜와 시간을 바꿔 보내세요. 처음 쓰는 기능이라면 캘린더와 미리 알림에 각각 접근을 요청할 수 있어요. <a href="https://support.claude.com/ko/articles/11869619-ios-%EC%95%B1%EC%97%90%EC%84%9C-claude-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0">클로드 iOS 공식 도움말</a>에 따르면 무료 요금제에서도 쓸 수 있고, 이 두 작업에 별도 MCP 서버를 설치할 필요는 없어요.</p>
+        <div class="copy-block"><div class="prompt-bar"><span>일정과 할 일 함께 요청하기</span><button class="copy" type="button" data-copy="ios-both" hidden>복사</button></div><pre class="wrap" tabindex="0"><code id="ios-both">내일 오후 3시부터 4시까지 ‘시안 검토 회의’를 아이폰 캘린더에 등록해 줘.
+같은 날 오전 11시에 ‘팀에 시안 링크 보내기’를 아이폰 미리 알림에 추가해 줘.
+각각 어디에 저장했는지도 알려 줘.</code></pre><span role="status" aria-live="polite"></span></div>
+        <figure class="figure"><img src="/assets/blog/claude-iphone-calendar/hero.webp" width="1200" height="675" alt="오전 11시 미리 알림에 팀에 시안 링크 보내기, 오후 3시부터 4시까지 캘린더에 시안 검토 회의를 넣은 예시."><figcaption>저장할 내용을 시간순으로 정리한 예시예요. 실제 앱 화면과는 달라요.</figcaption></figure>
+        <h2 id="check">어디에 저장됐는지 확인하려면</h2>
+        <ol>
+          <li><strong>캘린더 앱에서 내일 날짜를 여세요.</strong> 오후 3시부터 4시까지 ‘시안 검토 회의’가 있는지 확인하세요. 회사와 개인 캘린더를 함께 쓴다면 이벤트를 열어 저장된 캘린더 이름도 살펴보세요.</li>
+          <li><strong>미리 알림 앱에서 ‘시안 링크’를 검색하세요.</strong> 날짜 옆에 오전 11시가 보이는지 확인하세요. 날짜만 지정하면 기본 설정에서는 오전 9시에 알림이 와요.</li>
+        </ol>
+        <p>두 항목을 한 화면에서 보고 싶다면 iOS 18 이상에서 캘린더 앱 하단의 <strong>캘린더 → 예정된 미리 알림</strong>을 선택하세요. <a href="https://support.apple.com/ko-kr/102484">Apple의 미리 알림 안내</a>에서 설정 화면도 볼 수 있어요.</p>
+        <h2 id="missing">회의만 들어가고 미리 알림이 빠졌다면?</h2>
+        <p>먼저 아이폰 설정에서 Claude를 검색해 미리 알림 접근 권한을 확인하세요. 새 목록을 만드는 요청은 지원되지 않으니 이미 있는 목록의 이름을 쓰세요. 아래 ‘업무’도 본인 목록 이름에 맞게 바꾸면 돼요.</p>
+        <div class="copy-block"><div class="prompt-bar"><span>빠진 미리 알림만 추가하기</span><button class="copy" type="button" data-copy="ios-reminder" hidden>복사</button></div><pre class="wrap" tabindex="0"><code id="ios-reminder">캘린더 일정은 그대로 둬.
+아이폰 미리 알림의 ‘업무’ 목록에 내일 오전 11시까지 ‘팀에 시안 링크 보내기’를 추가해 줘.</code></pre><span role="status" aria-live="polite"></span></div>
+        <p>반대로 회의가 이미 초대장으로 들어왔다면 두 번째 문구만 쓰세요. 회의를 중복 등록할 일이 줄어들어요.</p>
+        <h2 id="next">회의가 오후 1시로 당겨지면?</h2>
+        <p>‘회의 네 시간 전에 자료 보내기’가 목표였다면 미리 알림도 오전 9시로 옮겨야 해요. 위 예시에서는 각각 시각을 정했기 때문에 둘 다 다시 확인하세요. 다른 사람이 만든 회의는 편집 권한이 제한될 수 있어요.</p>
+        <p>나머지 할 일까지 밀렸다면 <a href="/ko/blog/claude-schedule/#replan">남은 시간에 맞춰 일정을 다시 짜는 프롬프트</a>를 써 보세요.</p>
+        <aside class="end" aria-labelledby="end-title">
+          <h2 id="end-title">다음 할 일 한 가지만 보고 싶다면</h2>
+          <p>약속과 알림만 필요하다면 아이폰 기본 앱으로 충분해요. 계획한 순서대로 한 번에 한 가지씩 보고 싶다면, 클로드가 짠 계획을 카드로 보여 주는 one-by.one도 있어요. AI 연결에는 구독이 필요해요.</p>
+          <p class="cta-row"><a class="btn" href="/ko/connect/#claude-app">클로드 연결 방법 보기</a></p>
+        </aside>
+      </article>
+        <section class="more" aria-labelledby="more-title">
+          <h2 id="more-title">이어서 읽기</h2>
+          <ul class="cards">
+              <li><a class="card" href="/ko/blog/claude-schedule/"><img src="/assets/blog/claude-schedule/hero-ko-schedule-thumb.webp" alt="" width="600" height="338" loading="lazy" decoding="async"><h3>클로드 일정관리 하는법: 프롬프트와 한계까지</h3><time datetime="2026-12-14">2026년 12월 14일</time></a></li>
+              <li><a class="card" href="/ko/blog/claude-mcp-connect/"><img src="/assets/blog/claude-mcp-connect/hero-ko-mcp-thumb.webp" alt="" width="600" height="338" loading="lazy" decoding="async"><h3>클로드 MCP 연결 방법: 사용법부터 모바일까지</h3><time datetime="2026-11-02">2026년 11월 2일</time></a></li>
+              <li><a class="card" href="/ko/blog/claude-custom-connector/"><img src="/assets/blog/claude-custom-connector/hero-connector-thumb.webp" alt="" width="600" height="338" loading="lazy" decoding="async"><h3>클로드 커넥터 추가방법: 무료 플랜 제한과 사용법까지</h3><time datetime="2026-11-02">2026년 11월 2일</time></a></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">
+        <a class="wordmark" href="/ko/" aria-label="one by one"><img src="/assets/icon.svg" width="28" height="28" alt="">one-by.one</a>
+        <nav class="footer-nav" aria-label="하단 메뉴">
+          <div>
+            <h2>제품</h2>
+            <a href="/ko/connect/">AI 연결</a>
+            <a href="/ko/blog/">블로그</a>
+            <a href="/manifesto/">만드는 이유</a>
+          </div>
+          <div>
+            <h2>지원</h2>
+            <a href="/support/">지원</a>
+            <a href="/privacy/">개인정보 처리방침</a>
+            <a href="/terms/">이용약관</a>
+          </div>
+          <div>
+            <h2>언어</h2>
+            <a href="/blog/" hreflang="en" lang="en">EN</a>
+            <a href="/ko/blog/" hreflang="ko" lang="ko" aria-current="true">한국어</a>
+          </div>
+        </nav>
+        <div class="company">
+          <p><a href="mailto:privacy@one-by.one">privacy@one-by.one</a> · <a href="mailto:support@one-by.one">support@one-by.one</a> · © 2026 one-by.one</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
