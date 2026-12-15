@@ -64,3 +64,20 @@ html:lang(ja) #worksheet .modes button {padding-inline:10px}
   html:lang(ja) #print-sheet::after {content:"one-by.one/ja/blog/task-breakdown-worksheet/"}
   html:lang(ja) .prose > .crumbs {display:none}
 }
+
+/* The finished example stays readable when the interactive editor is unavailable. */
+.prose .sheet-preview { display:grid; grid-template-columns:1.55fr 1fr; margin-top:22px; border:1px solid #dce0d7; border-radius:20px; overflow:hidden }
+.sheet-preview .sample, .sheet-preview .downloads { padding:20px; margin:0; min-width:0 }
+.prose .sheet-preview h2 { font-size:21px; letter-spacing:-.03em; line-height:1.25; margin:0 }
+.prose .sheet-preview ol { margin:14px 0; padding-left:0 }
+.prose .sheet-preview li, .prose .sheet-preview p { font-size:16px; line-height:1.5; margin:4px 0 }
+.prose .sheet-preview li { margin-block:10px }
+.prose .sheet-preview .downloads { background:#f2f7e7; flex-direction:column; justify-content:center; gap:10px }
+.sheet-preview .downloads .btn { width:100% }
+@media(max-width:640px) {
+  .prose .sheet-preview { grid-template-columns:1fr }
+  .prose .sheet-preview .downloads { flex-flow:row wrap }
+  .sheet-preview .downloads h2 { width:100% }
+  .sheet-preview .downloads .btn { width:auto; flex:1 1 90px }
+  .sheet-preview .sample, .sheet-preview .downloads { padding:16px }
+}

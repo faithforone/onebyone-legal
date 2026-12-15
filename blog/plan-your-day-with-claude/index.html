@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="/assets/doc.css?v=a92dcc3e3f">
     <script src="/assets/doc.js?v=5e7f9694db" defer></script>
     <meta name="color-scheme" content="light">
-    <title>How to use Claude to plan your day · one-by.one</title>
-    <meta name="description" content="How to use Claude to plan your day: copy one prompt, read the real plan Claude made from a sample day, and run it on your iPhone one card at a time.">
+    <title>Claude Planner Prompts for Busy Days and Late Meetings</title>
+    <meta name="description" content="Copy a Claude planner prompt, see a full day worked out, and replan after a late meeting. Keep the schedule in chat or save steps to your iPhone.">
     <link rel="canonical" href="https://one-by.one/blog/plan-your-day-with-claude/">
     <meta name="theme-color" content="#ffffff">
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -16,8 +16,8 @@
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="one-by.one">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="How to use Claude to plan your day · one-by.one">
-    <meta property="og:description" content="How to use Claude to plan your day: copy one prompt, read the real plan Claude made from a sample day, and run it on your iPhone one card at a time.">
+    <meta property="og:title" content="Claude Planner Prompts for Busy Days and Late Meetings">
+    <meta property="og:description" content="Copy a Claude planner prompt, see a full day worked out, and replan after a late meeting. Keep the schedule in chat or save steps to your iPhone.">
     <meta property="og:url" content="https://one-by.one/blog/plan-your-day-with-claude/">
     <meta property="og:image" content="https://one-by.one/assets/blog/plan-your-day-with-claude/og.jpg">
     <meta property="og:image:type" content="image/jpeg">
@@ -25,11 +25,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="A speech bubble on the left sends a stack of grey blocks, one of them lime green, toward a phone on the right that shows only the lime block.">
     <meta property="article:published_time" content="2026-10-25">
-    <meta property="article:modified_time" content="2026-12-03">
+    <meta property="article:modified_time" content="2026-12-15">
     <meta property="article:author" content="https://one-by.one/about/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="How to use Claude to plan your day · one-by.one">
-    <meta name="twitter:description" content="How to use Claude to plan your day: copy one prompt, read the real plan Claude made from a sample day, and run it on your iPhone one card at a time.">
+    <meta name="twitter:title" content="Claude Planner Prompts for Busy Days and Late Meetings">
+    <meta name="twitter:description" content="Copy a Claude planner prompt, see a full day worked out, and replan after a late meeting. Keep the schedule in chat or save steps to your iPhone.">
     <meta name="twitter:image" content="https://one-by.one/assets/blog/plan-your-day-with-claude/og.jpg">
     <meta name="twitter:image:alt" content="A speech bubble on the left sends a stack of grey blocks, one of them lime green, toward a phone on the right that shows only the lime block.">
     <script type="application/ld+json">
@@ -39,11 +39,11 @@
     {
       "@type": "BlogPosting",
       "@id": "https://one-by.one/blog/plan-your-day-with-claude/#article",
-      "headline": "How to use Claude to plan your day",
-      "description": "How to use Claude to plan your day: copy one prompt, read the real plan Claude made from a sample day, and run it on your iPhone one card at a time.",
+      "headline": "Claude Planner Prompts for Busy Days and Late Meetings",
+      "description": "Copy a Claude planner prompt, see a full day worked out, and replan after a late meeting. Keep the schedule in chat or save steps to your iPhone.",
       "inLanguage": "en",
       "datePublished": "2026-10-25",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-15",
       "image": "https://one-by.one/assets/blog/plan-your-day-with-claude/og.jpg",
       "mainEntityOfPage": "https://one-by.one/blog/plan-your-day-with-claude/",
       "url": "https://one-by.one/blog/plan-your-day-with-claude/",
@@ -84,7 +84,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "How to use Claude to plan your day",
+          "name": "Claude Planner Prompts for Busy Days and Late Meetings",
           "item": "https://one-by.one/blog/plan-your-day-with-claude/"
         }
       ]
@@ -110,18 +110,19 @@
       <div class="doc-col">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog/">Blog</a><span aria-hidden="true">/</span><a href="/blog/#plan">Plan with your AI</a></nav>
         <article class="prose">
-        <h1>How to use Claude to plan your day</h1>
-        <p class="meta">By <a href="/about/">Sam</a> · Updated <time datetime="2026-12-03">December 3, 2026</time> · 8 min read</p>
-        <p class="lede">How to use Claude to plan your day: paste one prompt with your fixed events, to-dos and habits, and ask for one line per step. Claude orders the list, adds travel and prep, and tells you what does not fit. In our test below it fit a 90-minute report, laundry and three habits around three fixed events and asked nothing.</p>
+        <h1>Claude Planner Prompts for Busy Days and Late Meetings</h1>
+        <p class="meta">By <a href="/about/">Sam</a> · Updated <time datetime="2026-12-15">December 15, 2026</time> · 8 min read</p>
+        <p class="lede">Give Claude your fixed appointments, travel time and the work you need to finish. Ask for a start time and a duration for each step. You can do this in a regular chat without connecting a calendar or installing an app.</p>
+        <p><a href="#prompt">Copy the daily prompt</a> for a schedule you can read in chat. If your morning has already slipped, <a href="#replan">replan from right now</a>. To tap Done on your iPhone as you go, <a href="#iphone">save the steps as cards</a> with our app, one-by.one.</p>
         <figure class="post-hero"><img src="/assets/blog/plan-your-day-with-claude/hero-claude-day.webp" alt="A speech bubble on the left sends a stack of grey blocks, one of them lime green, toward a phone on the right that shows only the lime block." width="1200" height="675" loading="eager" fetchpriority="high"></figure>
 
-        <h2 id="prompt">The prompt to copy</h2>
-        <p id="steps">Fill in the brackets and paste it into a new chat, in the morning or the evening before. Three things make it work: say what is fixed, give rough minutes, and let Claude drop a habit that does not fit.</p>
+        <h2 id="prompt">How do I plan my day in Claude?</h2>
+        <p id="steps">Replace the brackets with your own times and tasks, then paste the prompt into Claude. For a worked example, jump to <a href="#result">the schedule Claude made</a> from a day with laundry, a report and a dentist appointment.</p>
         <div class="copy-block"><div class="prompt-bar"><span>Daily planning prompt</span><button class="copy" type="button" data-copy="day-prompt" aria-label="Daily planning prompt Copy" hidden>Copy</button></div><pre class="wrap" tabindex="0" aria-label="Daily planning prompt"><code id="day-prompt">Plan my day for [today / tomorrow].
 
 My day
 - Wake up: [7:00]. Done by: [22:30].
-- Fixed events: use my calendar if you can see it. Otherwise: [time, event, travel time].
+- Fixed events: [start and end times, event, travel time each way].
 - Things I must do: [task, rough minutes, deadline].
 - Habits I want to keep: [for example a 20-minute walk, 10 pages of reading, stretching].
 - My energy: [for example I focus best before noon and drop after lunch].
@@ -136,10 +137,22 @@ How to plan
 
 Ask me up to three questions first if something important is missing.
 
-Then give the plan as one line per step: start time, short action, minutes.</code></pre><span role="status" aria-live="polite"></span></div>
+Give me one line per step with a start time, a short action and the minutes needed. List any assumptions. Show the draft in this chat and wait for my approval before changing anything elsewhere.</code></pre><span role="status" aria-live="polite"></span></div>
+
+        <h2 id="replan">What if my meeting runs late?</h2>
+        <p>Tell Claude what’s finished, what still needs the full time and when you have to leave. In this example, a call ends at 10:40 instead of 10:00. The bus still leaves at 13:25.</p>
+        <div class="copy-block"><div class="prompt-bar"><span>Replan after a late call</span><button class="copy" type="button" data-copy="late-call" aria-label="Copy replan after a late call" hidden>Copy</button></div><pre class="wrap" tabindex="0" aria-label="Replan after a late call"><code id="late-call">It’s 10:40. The call is over and the laundry is done. I still need 90 uninterrupted minutes for a report, 40 minutes for lunch and 10 minutes to get ready. I need to leave at 13:25. Keep a 10-minute buffer before I leave. Can I also fit a 20-minute walk? Show the math, give me a revised schedule and leave everything after 13:25 alone.</code></pre><span role="status" aria-live="polite"></span></div>
+        <p><strong>One way to check the answer.</strong> There are 165 minutes left. The report, lunch, prep and buffer take 150. A 20-minute walk would leave you five minutes short.</p>
+        <ul>
+          <li><strong>10:40–12:10</strong> Write the report.</li>
+          <li><strong>12:10–12:50</strong> Eat lunch.</li>
+          <li><strong>12:50–13:05</strong> Take a 15-minute walk or keep the time free.</li>
+          <li><strong>13:05–13:15</strong> Get ready. Keep the last ten minutes clear.</li>
+        </ul>
+        <p>If “write the report” still feels too big, use the <a href="/blog/task-breakdown-worksheet/#worksheet">task breakdown worksheet</a> to pick the first thing to put on the page.</p>
 
         <h2 id="input">What we sent</h2>
-        <p>The prompt filled in with a sample day: three fixed events, four tasks and three habits. We sent it once on December 3, 2026, in an incognito chat with Opus 5.5 and no connectors on.</p>
+        <p>We tested an earlier version of the prompt with three fixed events, four tasks and three habits. We sent it once on December 3, 2026, in an incognito chat with Opus 5.5 and no connectors on.</p>
         <div class="copy-block"><div class="prompt-bar"><span>Our message to Claude</span></div><pre class="wrap" tabindex="0" aria-label="Our message to Claude"><code>Plan my day for tomorrow.
 
 My day
@@ -202,17 +215,17 @@ Assumptions: you need 10 minutes to get ready before going out and before the ca
         <p>Read the assumptions before you start. Breakfast at 20 minutes and lunch at 40 are Claude&rsquo;s guesses, and so is the 15 minutes for ten pages. Reply with your own numbers: &ldquo;Breakfast takes me 30 minutes. Redo the morning.&rdquo; Planning only the evening? The <a href="/blog/after-work-routine/">after work routine</a> prompt starts from the moment you get home.</p>
 
         <h2 id="calendar">Let Claude read your calendar</h2>
-        <p>With Google Calendar connected, Claude reads tomorrow&rsquo;s events when the prompt asks, so you can leave the event list out. To connect it:</p>
+        <p>Once you connect Google Calendar, replace the fixed events line with “Read tomorrow’s events from Google Calendar and keep their times fixed.” Add travel estimates for any trips.</p>
         <ol>
           <li>In Claude, open <strong>Customize</strong>, then <strong>Connectors</strong>.</li>
           <li>Find <strong>Google Calendar</strong> and select <strong>Connect</strong>.</li>
           <li>Sign in to Google and grant the permissions.</li>
           <li>In a chat, select <strong>+</strong> at the lower left of the message box, choose <strong>Connectors</strong> and turn on Google Calendar.</li>
         </ol>
-        <p><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">Anthropic&rsquo;s Help Center</a> lists it for every plan, Free included. On Team and Enterprise, an Owner enables it for the organization first. Apple Calendar and Outlook are in our <a href="/blog/claude-calendar-integration/">Claude calendar integration</a> guide. Without a connector, paste tomorrow&rsquo;s events as plain text: time, title, travel.</p>
+        <p><a href="https://support.claude.com/en/articles/10166901-use-google-workspace-connectors">Anthropic&rsquo;s Help Center</a> lists it for every plan, Free included. If Google Calendar is disabled for your Team or Enterprise workspace, ask an owner to enable it. Apple Calendar and Outlook are in our <a href="/blog/claude-calendar-integration/">Claude calendar integration</a> guide. Without a connector, paste each event’s time, title and travel estimate into the chat.</p>
 
         <h2 id="after">Where a plan in a chat stops</h2>
-        <p>The plan is text. It does not know which line you are on. When the laundry finishes, a chat reply does not ring. To find your next step you reopen the chat and look for your place. Claude for iOS can create reminders if you allow it, and paid Claude plans can run scheduled tasks, so you can ask for an alert when the washer finishes. Each alert is one you ask for. Copying the plan into a calendar or a to-do app gives you a list again.</p>
+        <p>A schedule in chat is enough if you only need to know what fits. When you finish the report, you can look back at the schedule or tell Claude what changed. If you want a reusable list across days, a <a href="/blog/claude-to-do-list/#skill">Claude skill with a task file</a> can keep track of unfinished work.</p>
 
         <h2 id="cards">The plan as cards</h2>
         <p><a href="/one-task-at-a-time-app/">one-by.one</a> is our iPhone app. Your own Claude makes the plan and saves it as cards, and the app shows one card at a time with Start, Done, Later, Remove and Undo. A wait, like the laundry, becomes a small round timer, and its next card comes back when the wait ends. When your day changes, tell your AI. It replans the rest.</p>
@@ -220,21 +233,21 @@ Assumptions: you need 10 minutes to get ready before going out and before the ca
         <figure class="phone"><img src="/assets/blog/chatgpt-daily-planner-prompt/app-timer-ball.webp" alt="The one-by.one iPhone app showing a Make sauce card with a 9:52 timer and a Done slider. A small round ball at the top right counts down a wait of 4 minutes." width="600" height="1304" loading="lazy" decoding="async"><figcaption>The round ball counts down a wait while you do the next card.</figcaption></figure>
 
         <h2 id="iphone">Can Claude plan your day and send it to an app on your iPhone?</h2>
-        <p>Yes. Claude saves the plan to one-by.one through a custom connector (MCP). Set it up once. Claude&rsquo;s Free plan allows one custom connector and paid plans allow more; on Team and Enterprise an owner may need to add it first:</p>
+        <p>Yes. Connect Claude to one-by.one once, then tell it which steps to save. You can leave the rest of the day in the chat.</p>
         <ol>
-          <li><strong>Install one-by.one</strong> on your iPhone and sign in with Apple or Google.</li>
-          <li><strong>Add the connector to Claude.</strong> In the app, tap Open your AI, or add the server URL below as a custom connector in Claude&rsquo;s settings. The <a href="/connect/">Connect guide</a> has each step, and <a href="/blog/add-custom-connector-in-claude/">adding a custom connector in Claude</a> covers common errors.</li>
-          <li><strong>Allow access</strong> on the page that opens, signed in with the same one-by.one account as on your iPhone. Back in Claude, turn the connector on in your chat.</li>
-          <li><strong>Add one line to the end of the prompt:</strong> &ldquo;Save this plan to one-by.one, one action per card, and tell me when it is ready.&rdquo;</li>
+          <li>Sign in to one-by.one on your iPhone.</li>
+          <li>Open <a href="https://claude.ai/directory/one-by-one">one-by.one in Claude’s directory</a> and choose Connect. Sign in with the same one-by.one account and select Allow.</li>
+          <li>In the chat with your schedule, enable the connector. Review the times before sending a request like this one.</li>
         </ol>
+        <div class="copy-block"><div class="prompt-bar"><span>Save two steps to iPhone</span><button class="copy" type="button" data-copy="save-two-steps" aria-label="Copy save two steps to iphone" hidden>Copy</button></div><pre class="wrap" tabindex="0" aria-label="Save two steps to iPhone"><code id="save-two-steps">Save just these two tasks to one-by.one for today, in this order. Write the report (90 minutes), then eat lunch (40 minutes). Keep all other tasks unchanged. Tell me which cards you saved.</code></pre><span role="status" aria-live="polite"></span></div>
+        <p>Open one-by.one and look for the report card. If it’s missing, check the account you connected before sending the request again. For manual setup, follow the <a href="/connect/">connection guide</a> and use this server URL.</p>
         <div class="copy-block"><div class="url"><pre tabindex="0" aria-label="MCP server URL"><code id="server-url">https://mcp.one-by.one/mcp</code></pre><button class="copy" type="button" data-copy="server-url" aria-label="MCP server URL Copy" hidden>Copy</button></div><span role="status" aria-live="polite"></span></div>
-        <figure class="phone"><img src="/assets/blog/add-custom-connector-in-claude/app-connect-screen.webp" alt="The one-by.one iPhone app on the step Add one-by.one to your AI, with an Open your AI button and the choices On a computer, Skip AI today and More." width="600" height="1304" loading="lazy" decoding="async"><figcaption>Step 2 starts from this screen in the app.</figcaption></figure>
-        <p>Your phone gets the cards: the first one is on screen with a Start button, and the rest wait out of sight. If you turn on calendar sharing in the app and pick calendars, your connected AI sees the next seven days of event titles and times; &ldquo;Hide event names&rdquo; sends &ldquo;Busy&rdquo; instead, and one-by.one never writes to your calendars.</p>
-        <p>Where it is not better: the app is for iPhone and Apple Watch only, sending this plan to it needs your own AI connected, and it has no free tier: <a href="/one-task-at-a-time-app/#notify">US$9.99 a year</a> in the United States, the launch price for the first 200 subscribers. The prompt works on its own in any Claude chat.</p>
+        <figure class="phone"><img src="/assets/blog/add-custom-connector-in-claude/app-connect-screen.webp" alt="The one-by.one iPhone app on the step Add one-by.one to your AI, with an Open your AI button and the choices On a computer, Skip AI today and More." width="600" height="1304" loading="lazy" decoding="async"><figcaption>You can also start from Open your AI in the iPhone app.</figcaption></figure>
+        <p>The <a href="/one-task-at-a-time-app/">one-by.one app</a> runs on iPhone and Apple Watch. It requires a subscription after the trial. If all you need is the schedule, keep the reply in Claude.</p>
 
         <aside class="end" aria-labelledby="end-title">
           <h2 id="end-title">Run this plan on iPhone, one card at a time</h2>
-          <p>Connect your own ChatGPT or Claude. Eligible new subscribers get 7 days free; a subscription is required afterward.</p>
+          <p>Connect your own ChatGPT or Claude. Eligible new subscribers get 7 days free. A subscription is required afterward.</p>
           <p class="cta-row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6766732077?pt=128870540&amp;ct=blog-en&amp;mt=8">Get one-by.one for iPhone</a></p>
         </aside>
       </article>
