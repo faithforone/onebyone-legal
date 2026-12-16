@@ -114,13 +114,13 @@
         <article class="prose">
         <h1>클로드 MCP 연결 방법: 사용법부터 모바일까지</h1>
         <p class="meta"><a href="/about/">Sam</a> · <time datetime="2026-11-02">2026년 11월 2일</time> 업데이트 · 8분 읽기</p>
-        <p class="lede">클로드 MCP 연결 방법은 세 단계예요. Customize &gt; Connectors에서 Add custom connector를 눌러 서버 주소를 넣고, 로그인을 마친 뒤, 대화의 + 메뉴에서 커넥터를 켜면 돼요. 따라 해 볼 예시는 one-by.one이에요.</p>
+        <p class="lede">클로드에서 Customize &gt; Connectors를 열고 Add custom connector를 누르세요. 서버 주소를 입력하고 로그인한 뒤, 대화창의 + 메뉴에서 커넥터를 켜면 돼요. one-by.one을 예로 들어 볼게요.</p>
         <figure class="post-hero"><img src="/assets/blog/claude-mcp-connect/hero-ko-mcp.webp" alt="왼쪽 말풍선에서 출발한 선이 라임색 점 네 개를 지나 오른쪽 휴대폰 속 라임색 카드 한 장에 닿아요." width="1200" height="675" loading="eager" fetchpriority="high"></figure>
 
-        <h2 id="what">클로드 MCP 뜻: MCP가 뭔가요?</h2>
-        <p>클로드가 바깥 서비스를 쓰게 해 주는 통로를 &lsquo;커넥터&rsquo;라고 부르고, 그 통로의 규격이 MCP예요. MCP는 Model Context Protocol의 줄임말이에요. Anthropic이 만든 개방형 표준으로, AI 앱이 외부 도구와 데이터에 연결되도록 해 줘요. 콘센트 규격이 같으면 어떤 기기든 꽂을 수 있는 것과 비슷해요.</p>
-        <p>클로드에서는 이 연결을 <strong>커넥터</strong>라고 불러요. 커넥터를 켜 두면 클로드가 캘린더, 문서, 이슈 트래커 같은 서비스에서 정보를 찾고, 내 권한 안에서 작업까지 대신 해 줘요.</p>
-        <p>예전에는 MCP 서버가 내 노트북 안에서만 돌아갔어요. 지금은 인터넷에 올려 둔 <strong>원격 MCP 서버</strong>에 주소(URL) 하나로 연결해요. 연결하는 길은 두 가지예요.</p>
+        <h2 id="what">MCP와 커넥터는 어떻게 다른가요?</h2>
+        <p>클로드를 캘린더나 문서 서비스에 연결해 주는 도구가 <strong>커넥터</strong>예요. 커넥터를 켜면 클로드가 필요한 정보를 찾고, 내가 허용한 범위 안에서 작업을 대신할 수 있어요.</p>
+        <p>MCP(Model Context Protocol)는 AI 앱이 외부 도구를 쓰거나 데이터를 불러올 때 따르는 규격이에요. Anthropic이 만든 개방형 표준이라 여러 AI 앱이 같은 방식으로 서비스에 연결할 수 있어요.</p>
+        <p>예전에는 노트북에서 직접 MCP 서버를 실행해야 했어요. 지금은 원격 서버의 주소만 알아도 클로드에 추가할 수 있어요. 연결하려는 서비스가 디렉터리에 있는지 먼저 확인해 보세요.</p>
         <ul>
           <li><strong>디렉터리 커넥터.</strong> Anthropic이 모아 둔 목록에서 골라 연결해요. Google Calendar처럼 이름만 찾으면 돼요.</li>
           <li><strong>커스텀 커넥터.</strong> 목록에 없는 서비스라도 원격 MCP 서버 주소를 알면 직접 추가할 수 있어요.</li>
@@ -133,7 +133,7 @@
           <li><strong>서비스 계정.</strong> one-by.one의 경우 iPhone 앱에서 만드는 one-by.one 계정이에요.</li>
         </ul>
         <div class="copy-block"><div class="url"><pre tabindex="0" aria-label="MCP 서버 주소"><code id="server-url">https://mcp.one-by.one/mcp</code></pre><button class="copy" type="button" data-copy="server-url" aria-label="MCP 서버 주소 복사" hidden>복사</button></div><span role="status" aria-live="polite"></span></div>
-        <p>하나만 기억해 두면 나중에 막힐 때 도움이 돼요. 클로드는 내 기기가 아니라 Anthropic의 클라우드에서 서버에 접속해요. 모바일 앱도 마찬가지예요. 그래서 서버는 공개 인터넷에서 닿을 수 있어야 해요.</p>
+        <p>휴대폰에서 클로드를 쓸 때도 클로드는 Anthropic의 클라우드에서 서버에 접속해요. 내 노트북에서만 열리는 주소로는 연결할 수 없어요. 인터넷에서 접속할 수 있는 서버 주소가 필요해요.</p>
 
         <h2 id="web">클로드 MCP 연결 방법: 웹과 데스크톱</h2>
         <p>Free, Pro, Max 플랜 기준이에요. <a href="https://claude.com/docs/connectors/custom/add-unlisted">Anthropic</a>은 조직에 따라 추가 창의 모양이 다르다고 안내해요. 이름, 주소, 고급 설정이 한 화면에 나오기도 하고, 두 단계로 나뉘어 <strong>계속</strong> 버튼이 나오기도 해요. 한국어 도움말은 메뉴를 &lsquo;사용자 정의 &gt; 커넥터&rsquo;로 적고 있어서, 화면 언어에 따라 영어(Customize, Connectors)와 한국어 이름이 섞여 보일 수 있어요.</p>
@@ -174,8 +174,8 @@
         <p>one-by.one은 권한을 세 가지 요청해요. <code>context:read</code>는 계획에 쓰라고 공유한 정보를 읽는 권한, <code>activity:read</code>는 계획과 활동 기록을 읽는 권한, <code>activity:write</code>는 계획을 만들거나 바꾸고 활동을 저장하는 권한이에요. API 키나 토큰은 필요 없어요. 계정 하나에 AI 앱을 3개까지 연결할 수 있고, AI 연결에는 구독이 필요해요.</p>
         <p>연결을 끊으려면 <strong>Customize</strong> &gt; <strong>Connectors</strong>에서 커넥터를 골라 <strong>Disconnect</strong>를 누르거나, iPhone 앱의 <strong>설정</strong> &gt; <strong>AI 앱</strong>에서 <strong>연결 해제</strong>를 누르세요. 이후 접근은 막히지만 one-by.one 기록과 AI가 이미 받은 정보는 지워지지 않아요.</p>
 
-        <h2 id="errors">클로드 MCP 연결 안됨: 이럴 때 확인하세요</h2>
-        <p>주소, 로그인, 대화의 스위치 순서로 확인해 보세요.</p>
+        <h2 id="errors">클로드가 MCP 서버에 연결되지 않을 때</h2>
+        <p>서버 주소가 맞는지, 로그인을 마쳤는지, 지금 대화에서 커넥터를 켰는지 순서대로 확인해 보세요.</p>
         <ul>
           <li><strong>Team, Enterprise인데 추가 버튼이 없어요.</strong> 구성원은 직접 추가할 수 없어요. Owner에게 부탁하고, 추가된 뒤 직접 Connect하세요.</li>
           <li><strong>Free 플랜에서 더 추가되지 않아요.</strong> 커스텀 커넥터 1개 한도에 걸린 거예요. 기존 것을 Remove한 뒤 새로 추가하세요.</li>
@@ -191,7 +191,7 @@
 
         <h2 id="trust">연결하기 전에 알아 둘 것</h2>
         <p>Anthropic은 커스텀 커넥터를 검증하지 않아요. 원격 서버는 클로드에게 데이터를 읽고, 바꾸고, 지우는 도구를 줄 수 있어요. 믿을 수 있는 곳의 서버에만 연결하고, 승인 화면의 권한을 읽고, 도구 요청을 살펴보세요. Always allow는 믿는 서버에만 쓰고, 쓰지 않는 커넥터는 꺼 두세요. 클로드는 OAuth 로그인 과정에서 내 비밀번호를 보지 못해요. AI가 one-by.one에서 받는 정보는 <a href="/privacy/#connected-ai">개인정보 처리방침(영어)</a>에 나와 있어요.</p>
-        <p>연결이 끝났다면 <a href="/ko/connect/">AI 연결 페이지</a>에서 다른 AI 앱 설정도 볼 수 있어요.</p>
+        <p>ChatGPT나 Claude Code도 함께 쓴다면 <a href="/ko/connect/">AI 연결 페이지</a>에서 앱별 설정 방법을 확인하세요.</p>
 
         <aside class="end" aria-labelledby="end-title">
           <h2 id="end-title">클로드를 one-by.one에 연결해 보세요</h2>
